@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
     {
       "id": "ann-21988",
@@ -13,6 +13,18 @@
         "es": "Detalles de la versión 7.2"
       },
       "version": "7.2"
+    },
+    {
+      "id": "ann-3364",
+      "kind": "event",
+      "start": "2026-12-05T05:00",
+      "end": "2026-12-14T03:59",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/d76cdab75f5f952a213e564f6b0a5a51_4833124728348338813.jpg",
+      "title": {
+        "en": "Ley Line Overflow",
+        "ru": "Разлив артерий земли",
+        "es": "Evento «Crecida de líneas ley»"
+      }
     },
     {
       "id": "ann-21979",
