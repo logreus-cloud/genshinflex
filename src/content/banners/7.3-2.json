@@ -1,0 +1,13 @@
+{
+  "version": "7.3",
+  "phase": 2,
+  "start": "2027-01-05T18:00",
+  "end": "2027-01-26T15:00",
+  "featured": [{ "slug": "varka", "rerun": true }, { "slug": "nicole", "rerun": true }],
+  "fourStars": [],
+  "weapons": [],
+  "sources": [
+    { "title": "Genshin Impact Wiki", "url": "https://genshin-impact.fandom.com/wiki/Version/7.3" },
+    { "title": "Gematsu", "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16" }
+  ]
+}

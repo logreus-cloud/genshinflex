@@ -3722,5 +3722,377 @@
  "U7BUY — Бездна 7.2": {
   "en": "U7BUY — Spiral Abyss 7.2",
   "es": "U7BUY — Abismo de Espiral 7.2"
+ },
+ "Арлекино в Паре": {
+  "en": "Arlecchino Vaporize",
+  "es": "Arlecchino con Vaporizar"
+ },
+ "Арлекино, Син Цю и Беннет — стартовые": {
+  "en": "Arlecchino, Xingqiu and Bennett are opening characters",
+  "es": "Arlecchino, Xingqiu y Bennett son iniciales"
+ },
+ "Атаки Пневмы": {
+  "en": "Pneuma attacks",
+  "es": "Ataques de Pneuma"
+ },
+ "Атаки Пневмы есть у Нёвиллета, Лини и у Фурины в форме Пневмы — возьмите хотя бы одного из них": {
+  "en": "Neuvillette, Lyney and Pneuma-form Furina have Pneuma attacks — bring at least one of them",
+  "es": "Neuvillette, Lyney y Furina en forma Pneuma tienen ataques de Pneuma: lleva al menos a uno"
+ },
+ "Атаки Усии — против меков Пневмы": {
+  "en": "Ousia attacks — against Pneuma meks",
+  "es": "Ataques de Ousia — contra los mecas de Pneuma"
+ },
+ "Атаки в падении": {
+  "en": "Plunging attacks",
+  "es": "Ataques descendentes"
+ },
+ "Без Цзы Бай основным Гео-ДД возьмите Навию, Нин Гуан или Итто, а лечение — у Беннета": {
+  "en": "Without Zibai, use Navia, Ningguang or Itto as the main Geo DPS and Bennett for healing",
+  "es": "Sin Zibai, usa a Navia, Ningguang o Itto como DPS Geo principal y a Bennett para curar"
+ },
+ "Бейте только цели с наградой — остальные враги лишь отнимают время": {
+  "en": "Hit only the bounty targets — other enemies just waste time",
+  "es": "Ataca solo a los objetivos con recompensa: el resto solo te hace perder tiempo"
+ },
+ "Беннет закрывает лечение до полного HP": {
+  "en": "Bennett covers the healing to full HP",
+  "es": "Bennett se encarga de curar hasta la Vida máx."
+ },
+ "Беннета и Арлекино из стартового состава лучше сберечь до этого акта": {
+  "en": "Save opening characters Bennett and Arlecchino for this act",
+  "es": "Guarda a los iniciales Bennett y Arlecchino para este acto"
+ },
+ "В натиске элиты бейте всех врагов волны сразу: Дублёр всё равно выравнивает HP по самому здоровому": {
+  "en": "In the Elite Assault hit the whole wave at once: Stunt Double evens HP out to the healthiest enemy anyway",
+  "es": "En el Asalto de élite golpea a toda la oleada a la vez: el Doble de riesgo iguala la Vida al enemigo más sano de todos modos"
+ },
+ "В натиске элиты не выходите из зоны дуэли: там +40% к урону, а снаружи персонаж теряет HP": {
+  "en": "In the Elite Assault stay inside the Duel Zone: you get +40% DMG there and lose HP outside it",
+  "es": "En el Asalto de élite no salgas de la zona de duelo: dentro tienes +40 % de daño y fuera pierdes Vida"
+ },
+ "В натиске элиты сначала убирайте стражей, затем добивайте ослабленную элиту": {
+  "en": "In the Elite Assault take out the Attendants first, then finish off the weakened elite",
+  "es": "En el Asalto de élite elimina primero a los escoltas y luego remata a la élite debilitada"
+ },
+ "Вареса": {
+  "en": "Varesa",
+  "es": "Varesa"
+ },
+ "Вареса и Иансан — особые гости": {
+  "en": "Varesa and Iansan are special guests",
+  "es": "Varesa e Iansan son invitadas especiales"
+ },
+ "Возьмите лекаря: HP уходит весь бой. Щиты здесь хуже лечения — удары по щиту включают усиления Чёрных доспехов": {
+  "en": "Bring a healer: you lose HP the whole fight. Shields are worse than healing here — hits on a shield trigger the Shadowy Husks' buffs",
+  "es": "Lleva un sanador: pierdes Vida durante todo el combate. Aquí los escudos son peores que la curación: los golpes al escudo activan las mejoras de los Soldados del Vacío"
+ },
+ "Возьмите щитовика вроде Чжун Ли или Ноэлль либо постоянное лечение: Гео-разряды бьют весь бой": {
+  "en": "Bring a shielder like Zhongli or Noelle, or constant healing: Geo Discharges hit the whole fight",
+  "es": "Lleva un escudero como Zhongli o Noelle, o curación constante: las descargas Geo golpean todo el combate"
+ },
+ "Волны повторяются до конца боя. За 120 с. победить минимум 17 врагов. Звезда — 24.": {
+  "en": "Waves repeat until the end. Defeat at least 17 enemies in 120 s. Star — 24.",
+  "es": "Las oleadas se repiten hasta el final. Derrota al menos a 17 enemigos en 120 s. Estrella — 24."
+ },
+ "Воплощения лавы тушит Гидро: здесь пригодятся Син Цю или Е Лань": {
+  "en": "Hydro puts out the Avatars of Lava: Xingqiu or Yelan come in handy here",
+  "es": "El Hydro apaga a los Avatares de Lava: aquí vienen bien Xingqiu o Yelan"
+ },
+ "Враги, эффекты и время — по Genshin Impact Wiki. Злодей акта 6 на вики подписан как «Veteran Arithmetic Enhancer Mek», но по описанию (Гео-щит на ядре) это закалённый в боях генератор полей сверхвычислений. Универсальные команды — наш вывод из правил сезона, советы по злодеям — по Esports.ru; они спрятаны под кнопкой «Как проходить».": {
+  "en": "Enemies, effects and timers come from the Genshin Impact Wiki. The wiki labels the Act 6 villain \"Veteran Arithmetic Enhancer Mek\", but its description (a Geo shield on the core) matches a veteran Automated Supercomputing Field Generator. General teams are our own take on the season rules; villain tips follow Esports.ru and sit under the \"How to clear\" button.",
+  "es": "Enemigos, efectos y tiempos según la Genshin Impact Wiki. La wiki llama al villano del acto 6 «Veteran Arithmetic Enhancer Mek», pero por su descripción (escudo Geo en el núcleo) es un Generador de campo supercomputador automatizado veterano. Los equipos generales son nuestra interpretación de las reglas de la temporada; los consejos sobre villanos siguen a Esports.ru y están bajo el botón «Cómo superarlo»."
+ },
+ "Генератор поднимает поле пониженной гравитации: персонажи в нём прыгают намного выше": {
+  "en": "The generator raises a Gravity Reduction Field: characters inside it jump much higher",
+  "es": "El generador activa un campo de gravedad reducida: dentro, los personajes saltan mucho más alto"
+ },
+ "Генератор поднимает поле пониженной гравитации: персонажи в нём прыгают намного выше. Ядро генератора закрыто Гео-щитом": {
+  "en": "The generator raises a Gravity Reduction Field: characters inside it jump much higher. Its core is protected by a Geo shield",
+  "es": "El generador activa un campo de gravedad reducida: dentro, los personajes saltan mucho más alto. Su núcleo está protegido por un escudo Geo"
+ },
+ "Гео — против Фантазма и големов": {
+  "en": "Geo — against the Phantasm and the golems",
+  "es": "Geo — contra el Fantasma y los gólems"
+ },
+ "Гидро и щиты — против Чтецов Бездны": {
+  "en": "Hydro and shields — against the Abyss Lectors",
+  "es": "Hydro y escudos — contra los Lectores del Abismo"
+ },
+ "Гидро — против воплощения лавы и пиро-слайма": {
+  "en": "Hydro — against the Avatar of Lava and the Pyro Slime",
+  "es": "Hydro — contra el Avatar de Lava y el slime Pyro"
+ },
+ "Главные злодеи: акт 3 — Экспериментальный генератор поля, акт 6 — закалённый в боях генератор полей сверхвычислений, акт 8 — Лучезарный лунный геккон, акт 10 — Прожорливый Горный король-юмказавр": {
+  "en": "Main villains: Act 3 — Experimental Field Generator, Act 6 — a veteran Automated Supercomputing Field Generator, Act 8 — Radiant Moongecko, Act 10 — Gluttonous Yumkasaur Mountain King",
+  "es": "Villanos principales: acto 3 — Generador de Campo Experimental, acto 6 — un Generador de campo supercomputador automatizado veterano, acto 8 — Selenogeco Radiante, acto 10 — Rey Yumkasaurio Glotón"
+ },
+ "Гончие постоянно наносят урон по отряду — держите в нём лекаря": {
+  "en": "The Rifthounds keep damaging the party — keep a healer in it",
+  "es": "Los sabuesos dañan al equipo sin parar: lleva un sanador"
+ },
+ "Две волны, все меки с энергией Пневмы. Звезда — за 75 с.": {
+  "en": "Two waves, all meks carry Pneuma energy. Star — within 75 s.",
+  "es": "Dos oleadas, todos los mecas tienen energía de Pneuma. Estrella — en 75 s."
+ },
+ "Две волны. Звезда — за 75 с.": {
+  "en": "Two waves. Star — within 75 s.",
+  "es": "Dos oleadas. Estrella — en 75 s."
+ },
+ "Держите врагов подальше от монолита: персонажи с площадным уроном справятся быстрее": {
+  "en": "Keep enemies away from the Monolith: characters with AoE damage will be faster",
+  "es": "Mantén a los enemigos lejos del Monolito: los personajes con daño en área irán más rápido"
+ },
+ "Дублёр (натиск элиты): HP всех врагов время от времени выравнивается по врагу с наибольшим процентом HP": {
+  "en": "Enemy Stunt Double (Elite Assault): every so often all enemies have their HP% set to that of the enemy with the highest HP%",
+  "es": "Doble de riesgo (Asalto de élite): cada cierto tiempo el % de PV de todos los enemigos se iguala al del enemigo con más % de PV"
+ },
+ "Жуткие эффекты (натиск элиты): на части врагов висят кристаллы энергии. Они бьют отряд истинным уроном и с каждым ударом сильнее, до 6 раз. После смерти носителя кристалл переходит к ближайшему врагу с самым высоким процентом HP и сбрасывает усиление": {
+  "en": "Horror Effects (Elite Assault): some enemies carry Energy Crystal Clusters. They hit the party for True DMG and get stronger with each hit, up to 6 times. When the carrier dies, the cluster moves to the nearest enemy with the highest HP% and its stacks reset",
+  "es": "Efectos de terror (Asalto de élite): algunos enemigos llevan cúmulos de cristales de energía. Golpean al equipo con daño verdadero y se refuerzan con cada golpe, hasta 6 veces. Al morir el portador, el cúmulo pasa al enemigo cercano con más % de PV y sus acumulaciones se reinician"
+ },
+ "За 120 с. победить минимум 3 врагов. Звезда — 5.": {
+  "en": "Defeat at least 3 enemies in 120 s. Star — 5.",
+  "es": "Derrota al menos a 3 enemigos en 120 s. Estrella — 5."
+ },
+ "За 120 с. победить минимум 8 врагов. Звезда — 14.": {
+  "en": "Defeat at least 8 enemies in 120 s. Star — 14.",
+  "es": "Derrota al menos a 8 enemigos en 120 s. Estrella — 14."
+ },
+ "Звезда — за 75 с.": {
+  "en": "Star — within 75 s.",
+  "es": "Estrella — en 75 s."
+ },
+ "Зона запрета (натиск элиты): по арене ползают опасные зоны. Пока персонаж в зоне, каждые 2 с. он получает истинный урон": {
+  "en": "Performance Restricted Zone (Elite Assault): moving danger zones cross the arena and deal True DMG every 2 s while you stand in them",
+  "es": "Zona restringida (Asalto de élite): zonas peligrosas se mueven por la arena e infligen daño verdadero cada 2 s si estás dentro"
+ },
+ "Иансан — особый гость": {
+  "en": "Iansan is a special guest",
+  "es": "Iansan es invitada especial"
+ },
+ "Иансан — особый гость и единственный Электро-саппорт сезона; берегите её для акта 10": {
+  "en": "Iansan is a special guest and the season's only Electro support; save her for Act 10",
+  "es": "Iansan es invitada especial y el único apoyo Electro de la temporada; guárdala para el acto 10"
+ },
+ "Иллуги — стартовый": {
+  "en": "Illuga is an opening character",
+  "es": "Illuga es inicial"
+ },
+ "Иллуги — стартовый с бонусом; лучший отряд на геккона в акте 8": {
+  "en": "Illuga is an opening character with the bonus; the best team for the Moongecko in Act 8",
+  "es": "Illuga es inicial con bono; el mejor equipo contra el Selenogeco del acto 8"
+ },
+ "Как пройти Театр Воображариум в Genshin Impact 7.2: декабрь 2026": {
+  "en": "How to clear the Imaginarium Theater in Genshin Impact 7.2: December 2026 (in Russian)",
+  "es": "Cómo superar el Teatro Imaginarium en Genshin Impact 7.2: diciembre de 2026 (en ruso)"
+ },
+ "Летающего дрейка удобнее сбивать луком": {
+  "en": "The flying Drake is easier to shoot down with a bow",
+  "es": "Es más fácil derribar al Draco volador con un arco"
+ },
+ "Лечащие персонажи — против Громовых гончих": {
+  "en": "Healers — against the Thundercraven Rifthounds",
+  "es": "Sanadores — contra los Sabuesos de la Grieta Truenocuervo"
+ },
+ "Лечащие персонажи — против Лучезарной антилопы": {
+  "en": "Healers — against the Radiant Antelope",
+  "es": "Sanadores — contra el Carnero Radiante"
+ },
+ "Луки и щиты — в натиске элиты": {
+  "en": "Bows and shields — in the Elite Assault",
+  "es": "Arcos y escudos — en el Asalto de élite"
+ },
+ "Луки и щиты — против хиличурлов": {
+  "en": "Bows and shields — against the hilichurls",
+  "es": "Arcos y escudos — contra los hilichurls"
+ },
+ "Лучезарный кокон: геккон запирает персонажа в коконе. Чтобы выбраться, вылечите его до полного HP — это ещё и снижает сопротивление геккона Гео": {
+  "en": "Radiant Cocoon: the Moongecko traps a character in a cocoon. Heal them to full HP to break free — this also lowers the Moongecko's Geo RES",
+  "es": "Capullo Radiante: el geco encierra a un personaje en un capullo. Cúralo hasta la Vida máx. para liberarlo; además, reduce la RES Geo del geco"
+ },
+ "Мавуика": {
+  "en": "Mavuika",
+  "es": "Mavuika"
+ },
+ "Мавуика со щитом": {
+  "en": "Mavuika with a shield",
+  "es": "Mavuika con escudo"
+ },
+ "Моно-Гео": {
+  "en": "Mono Geo",
+  "es": "Mono Geo"
+ },
+ "Навия и Фурина — стартовые; ломает Гео-щиты актов 6 и 8": {
+  "en": "Navia and Furina are opening characters; breaks the Geo shields in Acts 6 and 8",
+  "es": "Navia y Furina son iniciales; rompe los escudos Geo de los actos 6 y 8"
+ },
+ "Навия и Чжун Ли быстро снимают Гео-щит, а Чжун Ли ещё и защищает отряд от Гео-волн": {
+  "en": "Navia and Zhongli strip the Geo shield quickly, and Zhongli also protects the party from Geo waves",
+  "es": "Navia y Zhongli rompen rápido el escudo Geo, y Zhongli además protege al equipo de las ondas Geo"
+ },
+ "Навия, Фурина и Беннет — стартовые": {
+  "en": "Navia, Furina and Bennett are opening characters",
+  "es": "Navia, Furina y Bennett son iniciales"
+ },
+ "Нет в базе KQM; оценка по тир-листам: SS — 92, S — 82, A — 72, B — 60": {
+  "en": "Not in the KQM database; score based on tier lists: SS — 92, S — 82, A — 72, B — 60",
+  "es": "No está en la base de KQM; puntuación según tier lists: SS — 92, S — 82, A — 72, B — 60"
+ },
+ "Николь и Дурин": {
+  "en": "Nicole and Durin",
+  "es": "Nicole y Durin"
+ },
+ "Нужен Пиро, который часто попадает по гранатам: Мавуика, Арлекино, Беннет": {
+  "en": "You need Pyro that hits the Flamegranates often: Mavuika, Arlecchino, Bennett",
+  "es": "Necesitas Pyro que golpee a menudo las granadas: Mavuika, Arlecchino, Bennett"
+ },
+ "Особые гости — Часка, Вареса, Кинич и Иансан: их можно взять, если они есть у вас, хотя их стихии не входят в сезон": {
+  "en": "Special guests — Chasca, Varesa, Kinich and Iansan: you can use them if you own them, even though their elements are not part of the season",
+  "es": "Invitados especiales — Chasca, Varesa, Kinich e Iansan: puedes usarlos si los tienes, aunque sus elementos no formen parte de la temporada"
+ },
+ "Отправляйте сюда слабых персонажей: враги ещё низкого уровня, а сильных лучше приберечь для злодеев": {
+  "en": "Send your weaker characters here: enemies are still low level, so save the strong ones for the villains",
+  "es": "Manda aquí a los personajes más débiles: los enemigos aún son de nivel bajo, así que guarda a los fuertes para los villanos"
+ },
+ "Отряд Цзы Бай с Линнеей сделан ровно под этого босса: Гео-урон и лечение в одном составе": {
+  "en": "Zibai and Linnea's team is made for this boss: Geo damage and healing in one lineup",
+  "es": "El equipo de Zibai y Linnea está hecho para este jefe: daño Geo y curación en una sola formación"
+ },
+ "Перед «Отзвуком пустотного шага» геккон оставляет Лунный якорь. Разбейте якорь — умение сорвётся, а геккон получит большой урон": {
+  "en": "Before Voidstep Reverberation the Moongecko leaves a Moonstone Anchor. Destroy the anchor to cancel the skill and deal massive damage to the gecko",
+  "es": "Antes de Reverberación del Paso del Vacío, el geco deja un Ancla de Piedra Lunar. Destrúyela para cancelar la habilidad e infligirle mucho daño"
+ },
+ "Пиро — в натиске элиты": {
+  "en": "Pyro — in the Elite Assault",
+  "es": "Pyro — en el Asalto de élite"
+ },
+ "Пиро — против Воплощения лавы и Попрыгуний": {
+  "en": "Pyro — against the Avatar of Lava and the Whopperflowers",
+  "es": "Pyro — contra el Avatar de Lava y las Florfalsas"
+ },
+ "Пиро — против Ледяных отражений": {
+  "en": "Pyro — against the Icebound Reflections",
+  "es": "Pyro — contra los Reflejos Congelados"
+ },
+ "Пневма у Нёвиллета в заряженной атаке": {
+  "en": "Neuvillette's Pneuma comes from his Charged Attack",
+  "es": "Neuvillette aplica Pneuma con su Ataque Cargado"
+ },
+ "Победить 2 цели за 120 с. Звезда — за 80 с.": {
+  "en": "Defeat 2 targets in 120 s. Star — within 80 s.",
+  "es": "Derrota 2 objetivos en 120 s. Estrella — en 80 s."
+ },
+ "Победить 3 цели за 110 с. Звезда — за 75 с.": {
+  "en": "Defeat 3 targets in 110 s. Star — within 75 s.",
+  "es": "Derrota 3 objetivos en 110 s. Estrella — en 75 s."
+ },
+ "Победить за 110 с. Звезда — за 65 с.": {
+  "en": "Win within 110 s. Star — within 65 s.",
+  "es": "Vence en 110 s. Estrella — en 65 s."
+ },
+ "Подожгите гранаты Пиро раньше, чем он их проглотит: он не сможет их съесть и надолго выйдет из строя": {
+  "en": "Ignite the Flamegranates with Pyro before he swallows them: he won't be able to eat them and will be out of action for a long while",
+  "es": "Prende las granadas con Pyro antes de que se las trague: no podrá comérselas y quedará fuera de combate un buen rato"
+ },
+ "Подойдут и Нёвиллет с Фуриной, и Мавуика с Беннетом и Иансан": {
+  "en": "Neuvillette with Furina, or Mavuika with Bennett and Iansan, also work",
+  "es": "También sirven Neuvillette con Furina o Mavuika con Bennett e Iansan"
+ },
+ "Подойдёт и полный Гео-отряд с Итто, Альбедо или Тиори": {
+  "en": "A full Geo team with Itto, Albedo or Chiori also works",
+  "es": "También sirve un equipo Geo completo con Itto, Albedo o Chiori"
+ },
+ "Пока босс оглушён, выкладывайте полную ротацию": {
+  "en": "While the boss is stunned, unload your full rotation",
+  "es": "Mientras el jefe está aturdido, haz tu rotación completa"
+ },
+ "Пока поле работает, атаки Пневмы по ядру генератора разрушают его и выключают поле": {
+  "en": "While the field is active, Pneuma attacks on the generator's core destroy it and shut the field down",
+  "es": "Mientras el campo está activo, los ataques de Pneuma contra el núcleo lo destruyen y apagan el campo"
+ },
+ "Поле гравитации помогает атакам в падении: Вареса здесь особенно сильна": {
+  "en": "The gravity field helps plunging attacks: Varesa is especially strong here",
+  "es": "El campo de gravedad favorece los ataques descendentes: Varesa es especialmente fuerte aquí"
+ },
+ "Продержаться 360 с., в конце в живых должен остаться хотя бы один персонаж. Звезда — победить 18 врагов.": {
+  "en": "Survive 360 s with at least one character standing at the end. Star — defeat 18 enemies.",
+  "es": "Aguanta 360 s con al menos un personaje en pie al final. Estrella — derrota a 18 enemigos."
+ },
+ "Против кристаллов энергии добивайте врагов быстро: чем дольше живёт носитель, тем больнее бьёт кристалл": {
+  "en": "Kill crystal carriers fast: the longer the carrier lives, the harder the cluster hits",
+  "es": "Elimina rápido a los portadores: cuanto más vive el portador, más fuerte golpea el cúmulo"
+ },
+ "Против меков Пневмы хороши атаки Усии — например, Фурина в форме Усии или Навия": {
+  "en": "Ousia attacks work well against Pneuma meks — for example Ousia-form Furina or Navia",
+  "es": "Contra los mecas de Pneuma van bien los ataques de Ousia, por ejemplo Furina en forma Ousia o Navia"
+ },
+ "Против слаймов и воплощения лавы нужен и Пиро, и Гидро — Пар заодно ускорит бой": {
+  "en": "Slimes and the Avatar of Lava need both Pyro and Hydro — Vaporize speeds things up too",
+  "es": "Contra los slimes y el Avatar de Lava hacen falta Pyro e Hydro; además, Vaporizar acelera el combate"
+ },
+ "Священные звери быстрые и агрессивные — добивайте их по одному": {
+  "en": "The Consecrated Beasts are fast and aggressive — take them down one by one",
+  "es": "Las Bestias Consagradas son rápidas y agresivas: acaba con ellas una a una"
+ },
+ "Сезон 30 — стихии: Пиро, Гидро, Гео": {
+  "en": "Season 30 — elements: Pyro, Hydro, Geo",
+  "es": "Temporada 30 — elementos: Pyro, Hydro, Geo"
+ },
+ "Сильные враги. Защищать монолит 240 с. Звезда — не меньше 35% HP монолита.": {
+  "en": "Powerful foes. Protect the Monolith for 240 s. Star — at least 35% Monolith HP.",
+  "es": "Enemigos poderosos. Protege el Monolito 240 s. Estrella — al menos el 35 % de PV del Monolito."
+ },
+ "Скрытое разложение: с начала боя все персонажи понемногу теряют HP": {
+  "en": "Concealed Corruption: from the start of the fight all characters slowly lose HP",
+  "es": "Corrupción oculta: desde el inicio del combate todos los personajes pierden Vida poco a poco"
+ },
+ "Сломайте щит Гео-атаками, атаками в падении или двуручным мечом, затем разрушьте ядро атаками Пневмы — поле выключится": {
+  "en": "Break the shield with Geo, plunging attacks or a claymore, then destroy the core with Pneuma attacks — the field shuts down",
+  "es": "Rompe el escudo con Geo, ataques descendentes o un mandoble y luego destruye el núcleo con ataques de Pneuma: el campo se apagará"
+ },
+ "Событие «Мрачный натиск»: Испытание флуктуаций артерий земли": {
+  "en": "Stygian Onslaught event: Ley Line Fluctuation Trial",
+  "es": "Evento «Conflagración estigia»: Prueba de fluctuación de líneas ley"
+ },
+ "Стартовых Навии и Фурины достаточно, чтобы пройти генератор": {
+  "en": "Opening characters Navia and Furina are enough to beat the generator",
+  "es": "Las iniciales Navia y Furina bastan para vencer al generador"
+ },
+ "Три волны по три врага. Звезда — за 85 с.": {
+  "en": "Three waves of three enemies. Star — within 85 s.",
+  "es": "Tres oleadas de tres enemigos. Estrella — en 85 s."
+ },
+ "Трудная сцена (натиск элиты): у элитных врагов есть стражи. Каждый страж даёт элите +10% к атаке и сопротивлениям и каждые 10 с. лечит её на 5% HP. Без стражей усиления пропадают": {
+  "en": "Tough Fight Scene (Elite Assault): elite enemies have Attendants. Each Attendant gives the elite +10% ATK and RES and heals it for 5% HP every 10 s. Without Attendants the buffs are gone",
+  "es": "Escena difícil (Asalto de élite): los enemigos de élite tienen escoltas. Cada escolta da a la élite +10 % de ATQ y RES y la cura un 5 % de Vida cada 10 s. Sin escoltas, las mejoras desaparecen"
+ },
+ "Урон по одной цели — в натиске элиты": {
+  "en": "Single-target damage — in the Elite Assault",
+  "es": "Daño a un solo objetivo — en el Asalto de élite"
+ },
+ "Цзы Бай с Линнеей проходит испытание удобнее всего": {
+  "en": "Zibai with Linnea clears this challenge most comfortably",
+  "es": "Zibai con Linnea supera este desafío con más comodidad"
+ },
+ "Щит Чтецов Бездны быстрее всего снимает Гидро": {
+  "en": "Hydro breaks the Abyss Lectors' shield fastest",
+  "es": "El Hydro rompe más rápido el escudo de los Lectores del Abismo"
+ },
+ "Щиты, атаки Усии и Пневмы — в натиске элиты": {
+  "en": "Shields, Ousia and Pneuma attacks — in the Elite Assault",
+  "es": "Escudos y ataques de Ousia y Pneuma — en el Asalto de élite"
+ },
+ "Юмказавр собирает огненные гранаты и выплёвывает их как бомбы": {
+  "en": "The Yumkasaur collects Flamegranates and spits them out as bombs",
+  "es": "El Yumkasaurio recoge granadas de fuego y las escupe como bombas"
+ },
+ "Ядро открыто, пока работает поле: тогда и выкладывайте взрывы стихий": {
+  "en": "The core is exposed while the field is up: that's when to use your Bursts",
+  "es": "El núcleo queda expuesto mientras el campo está activo: usa entonces las Definitivas"
+ },
+ "Лунный якорь быстрее ломают Гео-атаки и двуручные мечи": {
+  "en": "Geo attacks and claymores break the Moonstone Anchor fastest",
+  "es": "Los ataques Geo y los mandobles rompen antes el Ancla de Piedra Lunar"
  }
 }
