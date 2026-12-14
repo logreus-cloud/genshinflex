@@ -1,9 +1,12 @@
 // Вышедшие персонажи, которых ещё нет в genshin-db: берём их из Project Amber (gi.yatta.moe)
 // и дописываем в src/data/generated/characters*.json и public/data/levelup.json в том же формате.
+// Помимо ручного списка CHARACTERS, автопоиск находит вышедших персонажей в /en/avatar (slug из
+// beta-characters.json или kebab-case, версия из беты или src/content/banners/*.json).
 // Запуск: npm run import:amber (входит в npm run import, идёт после import-levelup).
+// Список: node scripts/import-amber.mjs --list — ничего не пишет и не качает детали, печатает авто-кандидатов.
 // Проверка: node scripts/import-amber.mjs --check — ничего не пишет, строит тем же кодом Весну
 // и сравнивает с данными genshin-db.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 // Слаг задан явно: у Валерия официальное имя Valeriy, а адреса и гайды живут на valery
 const CHARACTERS = [
@@ -21,6 +24,10 @@ const MORA = 202;
 const DEC = { ru: ',', en: '.', es: ',' };
 const FILES = { ru: 'characters.json', en: 'characters.en.json', es: 'characters.es.json' };
 const OUT = new URL('../src/data/generated/', import.meta.url);
+const BETA = new URL('../src/data/beta-characters.json', import.meta.url);
+const BANNERS = new URL('../src/content/banners/', import.meta.url);
+// Путешественники и манекены Чудесного мира Миллиастры — не отдельные персонажи
+const TRAVELER_IDS = new Set([10000005, 10000007, 10000117, 10000118]);
 
 const ELEMENTS = {
   Fire: 'pyro', Water: 'hydro', Wind: 'anemo', Electric: 'electro',
@@ -34,6 +41,19 @@ const SUBSTATS = {
   FIGHT_PROP_CRITICAL_HURT: { ru: 'Крит. урон', en: 'CRIT DMG', es: 'Daño CRIT' },
   FIGHT_PROP_CRITICAL: { ru: 'Шанс крит. попадания', en: 'CRIT Rate', es: 'Prob. CRIT' },
   FIGHT_PROP_ATTACK_PERCENT: { ru: 'Сила атаки', en: 'ATK', es: 'ATQ' },
+  FIGHT_PROP_HP_PERCENT: { ru: 'HP', en: 'HP', es: 'Vida' },
+  FIGHT_PROP_DEFENSE_PERCENT: { ru: 'Защита', en: 'DEF', es: 'DEF' },
+  FIGHT_PROP_ELEMENT_MASTERY: { ru: 'Мастерство стихий', en: 'Elemental Mastery', es: 'Maestría Elemental' },
+  FIGHT_PROP_CHARGE_EFFICIENCY: { ru: 'Восст. энергии', en: 'Energy Recharge', es: 'Recarga de Energía' },
+  FIGHT_PROP_HEAL_ADD: { ru: 'Бонус лечения', en: 'Healing Bonus', es: 'Bono de Curación' },
+  FIGHT_PROP_PHYSICAL_ADD_HURT: { ru: 'Бонус физ. урона', en: 'Physical DMG Bonus', es: 'Bono de Daño Físico' },
+  FIGHT_PROP_FIRE_ADD_HURT: { ru: 'Бонус Пиро урона', en: 'Pyro DMG Bonus', es: 'Bono de Daño Pyro' },
+  FIGHT_PROP_WATER_ADD_HURT: { ru: 'Бонус Гидро урона', en: 'Hydro DMG Bonus', es: 'Bono de Daño Hydro' },
+  FIGHT_PROP_GRASS_ADD_HURT: { ru: 'Бонус Дендро урона', en: 'Dendro DMG Bonus', es: 'Bono de Daño Dendro' },
+  FIGHT_PROP_ELEC_ADD_HURT: { ru: 'Бонус Электро урона', en: 'Electro DMG Bonus', es: 'Bono de Daño Electro' },
+  FIGHT_PROP_WIND_ADD_HURT: { ru: 'Бонус Анемо урона', en: 'Anemo DMG Bonus', es: 'Bono de Daño Anemo' },
+  FIGHT_PROP_ICE_ADD_HURT: { ru: 'Бонус Крио урона', en: 'Cryo DMG Bonus', es: 'Bono de Daño Cryo' },
+  FIGHT_PROP_ROCK_ADD_HURT: { ru: 'Бонус Гео урона', en: 'Geo DMG Bonus', es: 'Bono de Daño Geo' },
 };
 const FLAT = new Set(['FIGHT_PROP_ELEMENT_MASTERY', 'FIGHT_PROP_BASE_ATTACK']);
 // Базовые значения: у genshin-db они входят в стат возвышения
@@ -127,6 +147,13 @@ function stats(data, curve) {
 }
 
 function record(data, { slug, version }, code, en, curve, existing) {
+  if (typeof data?.name !== 'string' || !data.name.trim() || typeof en?.name !== 'string' || !en.name.trim()) {
+    throw new Error(`${slug}: отсутствует имя`);
+  }
+  const [month, day] = Array.isArray(data.birthday) && data.birthday.length === 2 ? data.birthday : [];
+  if (!Number.isInteger(month) || month < 1 || month > 12 || !Number.isInteger(day) || day < 1 || day > 31) {
+    throw new Error(`${slug}: некорректный день рождения`);
+  }
   const element = ELEMENTS[data.element];
   const weapon = WEAPONS[data.weaponType];
   const substat = SUBSTATS[data.specialProp]?.[code];
@@ -203,6 +230,128 @@ async function check(curve) {
   return problems;
 }
 
+const nameKey = (s = '') => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
+const toSlug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const parseTime = (s) => {
+  if (typeof s !== 'string' || !s) return NaN;
+  const norm = s.trim().replace(/^(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2})/, '$1T$2');
+  const iso = norm.includes('T') && !/(?:Z|[+-]\d{2}:?\d{2})$/i.test(norm) ? `${norm}Z` : norm;
+  return Date.parse(iso);
+};
+
+function loadBanners() {
+  return readdirSync(BANNERS)
+    .filter((f) => f.endsWith('.json'))
+    .flatMap((f) => {
+      const raw = JSON.parse(readFileSync(new URL(f, BANNERS), 'utf8'));
+      return Array.isArray(raw) ? raw : [raw];
+    })
+    .sort((a, b) => {
+      const [ta, tb] = [parseTime(a.start), parseTime(b.start)];
+      const [fa, fb] = [Number.isFinite(ta), Number.isFinite(tb)];
+      if (fa !== fb) return fa ? -1 : 1;
+      return fa ? ta - tb : 0;
+    });
+}
+
+function resolveVersion(betaChar, slug, releaseMs, banners) {
+  const betaVer = String(betaChar?.version ?? '').trim();
+  if (betaVer) return betaVer;
+  const bySlug = banners.find((b) => String(b.version ?? '').trim() && b.featured?.some((f) => (typeof f === 'string' ? f : f?.slug) === slug));
+  if (bySlug) return String(bySlug.version).trim();
+  let best = null;
+  for (const b of banners) {
+    const ver = String(b.version ?? '').trim();
+    const t = parseTime(b.start);
+    if (ver && Number.isFinite(t) && t <= releaseMs + 86_400_000 && (!best || t > best.t)) best = { t, version: ver };
+  }
+  return best?.version ?? null;
+}
+
+async function discover(existingEn) {
+  let items;
+  try {
+    items = (await json(`${API}/en/avatar`))?.items ?? {};
+  } catch (err) {
+    console.warn(`Amber: не удалось загрузить список персонажей (${err.message})`);
+    return [];
+  }
+  const now = Date.now();
+  const manualIds = new Set([CONTROL.id, ...CHARACTERS.map((c) => c.id)]);
+  const genshinDb = existingEn.filter((c) => !String(c.icon ?? '').startsWith(ASSETS));
+  const existingIds = new Set(genshinDb.map((c) => Number(c.id)));
+  const existingNames = new Set(genshinDb.flatMap((c) => [nameKey(c.nameEn), nameKey(c.name)]).filter(Boolean));
+  const usedSlugs = new Set([
+    ...CHARACTERS.map((c) => c.slug),
+    ...genshinDb.map((c) => c.slug).filter(Boolean),
+  ]);
+  const beta = JSON.parse(readFileSync(BETA, 'utf8')).characters ?? [];
+  const banners = loadBanners();
+  const found = [];
+
+  for (const item of Object.values(items)) {
+    if (!item || typeof item.name !== 'string' || !item.name.trim()) continue;
+    const id = Number(item.id);
+    if (!Number.isInteger(id) || TRAVELER_IDS.has(id) || /traveler|playerboy|playergirl/i.test(item.name)) continue;
+    if (typeof item.release !== 'number' || !Number.isFinite(item.release) || item.release <= 0 || item.release * 1000 > now) continue;
+    if (manualIds.has(id)) continue;
+    const key = nameKey(item.name);
+    if (!key || existingIds.has(id) || existingNames.has(key)) continue;
+
+    const betaChar = beta.find((b) => nameKey(b.slug) === key || nameKey(b.i18n?.en?.nameEn) === key);
+    const slug = String(betaChar?.slug ?? '').trim() || toSlug(item.name);
+    if (!slug || usedSlugs.has(slug)) {
+      console.warn(`Amber: пропуск ${item.name} (${id}) — конфликт slug ${slug || '(пустой)'}`);
+      continue;
+    }
+    const version = resolveVersion(betaChar, slug, item.release * 1000, banners);
+    if (!version) {
+      console.warn(`Amber: пропуск ${item.name} (${id}) — не удалось определить версию`);
+      continue;
+    }
+    usedSlugs.add(slug);
+    found.push({ id, name: item.name, slug, version, release: item.release });
+  }
+  return found.sort((a, b) => a.id - b.id);
+}
+
+async function prepare(c, curve, baseLists, existingMaterials) {
+  const langs = await fetchAll(c.id);
+  const records = {};
+  for (const code of ['ru', 'en', 'es']) {
+    records[code] = record(langs[code], c, code, langs.en, curve, baseLists[code]);
+  }
+  const urls = new Set([
+    records.ru.icon, records.ru.card, records.ru.splash,
+    ...[
+      records.ru.talents.normal, records.ru.talents.skill, records.ru.talents.burst,
+      ...records.ru.talents.passives, ...records.ru.constellations,
+    ].map((t) => t.icon),
+  ]);
+  for (const url of urls) {
+    const r = await fetch(url, { method: 'HEAD', headers: HEADERS, signal: AbortSignal.timeout(60_000) });
+    if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  }
+  const steps = levelup(langs.ru);
+  const materials = {};
+  for (const id of new Set([...steps.asc, ...steps.talents].flat().map(([x]) => x))) {
+    if (existingMaterials[id]) continue;
+    const [item, enItem, esItem] = [langs.ru.items?.[id], langs.en.items?.[id], langs.es.items?.[id]];
+    if (!item?.icon || !item.name || !enItem?.name || !esItem?.name) throw new Error(`${c.slug}: нет описания материала ${id}`);
+    materials[id] = { rarity: item.rank, icon: asset(item.icon), ru: item.name, en: enItem.name, es: esItem.name };
+  }
+  return { c, records, steps, materials };
+}
+
+if (process.argv.includes('--list')) {
+  const candidates = await discover(load('en'));
+  for (const c of candidates) {
+    console.log(`${c.id}  ${c.name}  slug=${c.slug}  v${c.version}  ${new Date(c.release * 1000).toISOString()}`);
+  }
+  console.log(`авто-кандидатов: ${candidates.length}`);
+  process.exit(0);
+}
+
 const curve = await json(`${API}/static/avatarCurve`);
 
 if (process.argv.includes('--check')) {
@@ -213,14 +362,29 @@ if (process.argv.includes('--check')) {
 }
 
 // Сначала всё собираем и проверяем: при ошибке ни один файл не меняется
-const fetched = [];
-for (const c of CHARACTERS) fetched.push({ c, langs: await fetchAll(c.id) });
+const baseLists = { ru: load('ru'), en: load('en'), es: load('es') };
+const autoCandidates = await discover(baseLists.en);
+const data = JSON.parse(readFileSync(LEVELUP, 'utf8'));
+
+const manualReady = [];
+for (const c of CHARACTERS) manualReady.push(await prepare(c, curve, baseLists, data.materials));
+
+const autoReady = [];
+for (const c of autoCandidates) {
+  try {
+    autoReady.push(await prepare(c, curve, baseLists, data.materials));
+  } catch (err) {
+    console.warn(`Amber: пропуск ${c.slug} (${c.id}): ${err.message}`);
+  }
+}
+
+const ready = [...manualReady, ...autoReady];
 
 const output = {};
 for (const code of ['ru', 'en', 'es']) {
-  const list = load(code);
-  for (const { c, langs } of fetched) {
-    const item = record(langs[code], c, code, langs.en, curve, list);
+  const list = [...baseLists[code]];
+  for (const { records } of ready) {
+    const item = records[code];
     const at = list.findIndex((x) => x.id === item.id || x.slug === item.slug);
     if (at >= 0) list[at] = item;
     else list.push(item);
@@ -228,35 +392,30 @@ for (const code of ['ru', 'en', 'es']) {
   output[code] = list.sort((a, b) => a.name.localeCompare(b.name, code));
 }
 
-const urls = new Set(output.ru.filter((c) => CHARACTERS.some((x) => x.slug === c.slug)).flatMap((c) => [
-  c.icon, c.card, c.splash,
-  ...[c.talents.normal, c.talents.skill, c.talents.burst, ...c.talents.passives, ...c.constellations].map((t) => t.icon),
-]));
-for (const url of urls) {
-  const r = await fetch(url, { method: 'HEAD', headers: HEADERS, signal: AbortSignal.timeout(60_000) });
-  if (!r.ok) throw new Error(`${url}: ${r.status}`);
-}
-
-const data = JSON.parse(readFileSync(LEVELUP, 'utf8'));
 const nearest = (id) => Object.keys(data.materials).filter((k) => Number(k) < 900000)
   .sort((a, b) => Math.abs(a - id) - Math.abs(b - id))[0];
-for (const { c, langs } of fetched) {
-  const steps = levelup(langs.ru);
+for (const { c, steps, materials } of ready) {
   data.characters[c.slug] = steps;
-  for (const id of new Set([...steps.asc, ...steps.talents].flat().map(([x]) => x))) {
+  for (const [id, m] of Object.entries(materials)) {
     if (data.materials[id]) continue;
-    const item = langs.ru.items[id];
     data.materials[id] = {
-      rarity: item.rank, sort: data.materials[nearest(id)]?.sort ?? 0, icon: asset(item.icon),
-      ru: item.name, en: langs.en.items[id].name, es: langs.es.items[id].name,
+      rarity: m.rarity, sort: data.materials[nearest(id)]?.sort ?? 0, icon: m.icon,
+      ru: m.ru, en: m.en, es: m.es,
     };
   }
 }
-// Заглушки материалов из утечки больше никому не нужны
+// Заглушки материалов из утечки удаляем, только если они больше не нужны ни одному персонажу
+const usedMaterials = new Set(
+  Object.values(data.characters).flatMap((ch) => [...(ch?.asc ?? []), ...(ch?.talents ?? [])].flat().map(([x]) => String(x))),
+);
 for (const [id, m] of Object.entries(data.materials)) {
-  if (CHARACTERS.some((c) => String(m.icon).startsWith(`/img/beta/${c.slug}-`))) delete data.materials[id];
+  if (!usedMaterials.has(id) && ready.some(({ c }) => String(m.icon).startsWith(`/img/beta/${c.slug}-`))) {
+    delete data.materials[id];
+  }
 }
 
 for (const code of ['ru', 'en', 'es']) writeFileSync(new URL(FILES[code], OUT), JSON.stringify(output[code]));
 writeFileSync(LEVELUP, JSON.stringify(data));
-console.log(`Amber: ${CHARACTERS.map((c) => c.slug).join(', ')}`);
+const manualLog = CHARACTERS.map((c) => c.slug).join(', ');
+const autoLog = autoReady.length ? autoReady.map(({ c }) => `${c.slug} (${c.id}, v${c.version})`).join(', ') : 'нет';
+console.log(`Amber: вручную — ${manualLog}; авто — ${autoLog}`);
