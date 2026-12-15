@@ -2,15 +2,15 @@
   "updated": "2026-12-15",
   "items": [
     {
-      "id": "ann-22078",
+      "id": "ann-22090",
       "kind": "version",
-      "start": "2026-12-14T04:10",
-      "end": "2026-12-15T23:00",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/07/30/c941908b14dcaf160083796a10645f89_8616124327291380672_transformed.jpg",
+      "start": "2026-12-16T00:00",
+      "end": "2027-01-26T23:00",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/08/c31233b6780c3a5a1b8a82450f122ef9_3013846325047207054_transformed.jpg",
       "title": {
-        "en": "Version 7.3 Update Maintenance Preview",
-        "ru": "Технические работы в связи с выходом версии 7.3",
-        "es": "Aviso de mantenimiento y actualización de la versión 7.3"
+        "en": "Version 7.3 Update Details",
+        "ru": "Подробности обновления 7.3",
+        "es": "Detalles de la versión 7.3"
       },
       "version": "7.3"
     },
@@ -68,30 +68,6 @@
       "start": "2026-12-14T05:00",
       "end": "2027-01-27T00:00",
       "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/233c6a90dce605704bba99efe3583062_580634854721065214.jpg",
-      "title": {
-        "en": "Genius Invokation TCG - The Forge Realm's Temper",
-        "ru": "Священный призыв семерых: В пламени горна",
-        "es": "Invocación de los Sabios - Al rojo vivo"
-      }
-    },
-    {
-      "id": "ann-21969",
-      "kind": "event",
-      "start": "2026-11-02T05:00",
-      "end": "2026-12-16T00:00",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/24d48be1e7998ca6e5f43f6771aedff5_2455336246588177925_transformed.png",
-      "title": {
-        "en": "The Grand Defense: Defy the Unjust Judgment",
-        "ru": "Всеобщая оборона: Отпор",
-        "es": "Evento «Defensa global: Contra el castigo injusto»"
-      }
-    },
-    {
-      "id": "ann-20834",
-      "kind": "event",
-      "start": "2026-11-02T05:00",
-      "end": "2026-12-16T00:00",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2024/11/05/cf324597e5d687e26d86f297e59c9ebd_2179973999643752178.jpg",
       "title": {
         "en": "Genius Invokation TCG - The Forge Realm's Temper",
         "ru": "Священный призыв семерых: В пламени горна",
