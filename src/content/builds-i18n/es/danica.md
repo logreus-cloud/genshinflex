@@ -1,18 +1,18 @@
 ---
 ---
 
-**En resumen:** espadachina Electro 5★ de la 7.3 para Superconductor Estelar. Fuera del campo, su ancla remata los golpes Electro y Cryo del personaje activo con ataques coordinados y acumula puntos de Excitación. Con la Excitación al máximo, Danica entra con Entrada E2 y se convierte en Doncella guardiana: escudo para el personaje activo y bono de ATQ al equipo con su definitiva.
+**En resumen:** personaje Electro 5★ de la 7.3 con mandoble, para Superconductor Estelar. Fuera del campo, su ancla truenopreciso remata los golpes Electro y Cryo del personaje activo con ataques coordinados y acumula determinación purificadora. Al máximo, Dánica entra con Voluntad protectora y adopta la forma de sirvienta: guardia imperial: escudo para el personaje activo y bono de ATQ al equipo con su definitiva.
 
-**Por qué vale la pena:** los enemigos alrededor del ancla pierden un 15% de RES Electro, y en esplendor (campo estrellapolar) otro 15% de RES Electro y un 30% de RES Cryo. Su pasiva además sube el daño base de Superconductor Estelar del equipo según su ATQ (0,7% por cada 100, hasta 14% con 2000 de ATQ).
+**Por qué vale la pena:** los enemigos cerca del ancla pierden un 15% de RES Electro, y en un campo estrellapolar otro 15% de RES Electro y un 30% de RES Cryo. Su pasiva además sube el daño base de Superconductor Estelar del equipo según su ATQ: 0,7% por cada 100, hasta 14% con 2000 de ATQ.
 
-**Estadísticas:** todo a ATQ: de él dependen el escudo, el bono de ATQ, el bono a la reacción y las constelaciones. La Recarga de Energía importa hasta C1: su definitiva cuesta 60.
+**Estadísticas:** todo a ATQ: de él dependen el escudo, el bono de ATQ y el bono a la reacción. A nivel 10 su definitiva da al equipo el 10% de su ATQ (400 como máximo): con 2500 de ATQ son +250. La Recarga de Energía importa hasta C1, porque su definitiva cuesta 60.
 
-**Espada exclusiva** (5★, 741 de ATQ base, 16,5% de ATQ): +16% de ATQ; sus golpes Electro aplican Edicto imperial al enemigo durante 15 s: +20% de daño de Superconductor Estelar del personaje activo. Cuando Danica provoca la reacción o golpea con ella, el edicto se refuerza: otro +16% de ATQ para ella y +20% de daño de reacción para el personaje activo. Funciona también fuera del campo, así que es una mejora para todo el equipo. Se añadirá a la base de la web con la 7.3.
+**Arma exclusiva** — el mandoble «Torrents of Spring» (5★, ATQ como estadística secundaria), su mejor opción. Da +16% de ATQ, y los golpes Electro de Dánica aumentan un 20% el daño de Superconductor Estelar del personaje activo durante 15 s. Cuando ella misma golpea con la reacción, el efecto se refuerza: otro +16% de ATQ para ella y +20% de daño de reacción para el personaje activo. Funciona también fuera del campo. Aún no está en la base de armas de la web.
 
-**La nueva espada 4★ de la 7.3** (45,9% de Recarga de Energía) también le va bien: tras 5 s fuera del campo da +20% de ATQ y un golpe del 280% de ATQ al entrar (una vez cada 14 s), y el efecto solo se pierde tras 10 s en el campo. Encaja con el estilo de «entrar con Entrada E2 y salir» y cubre la energía antes de C1.
+**Opción gratuita:** el mandoble 4★ «Colmillo Leoardiente» (Recarga de Energía), de un evento de la versión 7.3 que empieza el 31 de diciembre. Tras 5 s fuera del campo da +20% de ATQ y un golpe del 280% de ATQ al entrar, una vez cada 14 s. Encaja con el estilo de «entrar, dar el escudo y salir».
 
-**Segunda forma:** como Doncella de combate es una DPS en el campo con ataques de ancla y En el campo E2. Funciona en C6, pero hasta entonces Danica rinde más como apoyo.
+**Segunda forma:** si la juegas en el campo, Dánica usa Voluntad aniquiladora y se convierte en purgadora, un papel de DPS. Sin constelaciones rinde más como apoyo.
 
-**Constelaciones:** C1 resuelve la energía y refuerza las mejoras de ambas formas, C2 (Brindis de banquete) sube mucho el daño de reacción de todo el equipo y C4 da energía a los demás. Los mejores puntos para parar son C2 y C4.
+**Constelaciones:** C1 da 20 de energía por habilidad especial y duplica el bono de ATQ al equipo, C2 añade 10 golpes reforzados de Superconductor Estelar a cada miembro del equipo (+80% del ATQ de Dánica por golpe), C4 devuelve energía a los demás y C6 hace ascender un 15% el daño de la reacción. El mejor punto para parar es C2.
 
-Todo se basa en filtraciones: armas, artefactos y equipos están elegidos a partir de su kit, y los multiplicadores y el tipo de arma pueden cambiar en el lanzamiento.
+Los talentos y multiplicadores están cotejados con la versión 7.3 publicada. El orden de armas y artefactos sigue las primeras guías tras el lanzamiento y aún puede ajustarse.

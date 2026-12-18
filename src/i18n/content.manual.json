@@ -4094,5 +4094,389 @@
  "Лунный якорь быстрее ломают Гео-атаки и двуручные мечи": {
   "en": "Geo attacks and claymores break the Moonstone Anchor fastest",
   "es": "Los ataques Geo y los mandobles rompen antes el Ancla de Piedra Lunar"
+ },
+ "Бонус Крио урона +60%": {
+  "en": "Cryo DMG Bonus +60%",
+  "es": "Bonificación de Daño Cryo +60%"
+ },
+ "Бонус Анемо урона +60%": {
+  "en": "Anemo DMG Bonus +60%",
+  "es": "Bonificación de Daño Anemo +60%"
+ },
+ "3 волны, в каждой оба врага": {
+  "en": "3 waves, both enemies in each",
+  "es": "3 oleadas, con ambos enemigos en cada una"
+ },
+ "4 волны опричников; удобнее отряд с уроном по площади": {
+  "en": "4 waves of Oprichniki; AoE damage makes it easier",
+  "es": "4 oleadas de opríchniks; el daño en área lo facilita"
+ },
+ "один враг; неуязвим к Электро": {
+  "en": "single enemy; immune to Electro",
+  "es": "un solo enemigo; inmune a Electro"
+ },
+ "появляются по очереди; у каждого высокое сопротивление своей стихии": {
+  "en": "appear one after another; each resists its own element",
+  "es": "aparecen uno tras otro; cada uno resiste su propio elemento"
+ },
+ "появляются по очереди; мека заряжена Пневмой, её отключает Усия": {
+  "en": "appear one after another; the mek is Pneuma-aligned, Ousia shuts it down",
+  "es": "aparecen uno tras otro; el meca es de Pneuma, la Ousia lo desactiva"
+ },
+ "появляются одновременно; на них постоянно Гидро, заморозить нельзя": {
+  "en": "appear together; permanently affected by Hydro and cannot be frozen",
+  "es": "aparecen a la vez; siempre afectados por Hydro y no se pueden congelar"
+ },
+ "1-я половина: Анастасия": {
+  "en": "1st half: Anastasya",
+  "es": "1.ª mitad: Anastasia"
+ },
+ "Бонус Крио урона этажа и благословение. В зале 11-2 враг не получает Электро урон — бьёт Анастасия": {
+  "en": "Floor Cryo bonus plus the blessing. The 11-2 enemy takes no Electro DMG, so Anastasya does the work",
+  "es": "Bonificación Cryo del piso y la bendición. El enemigo de 11-2 no recibe daño Electro, así que pega Anastasia"
+ },
+ "1-я половина: Скирк": {
+  "en": "1st half: Skirk",
+  "es": "1.ª mitad: Skirk"
+ },
+ "1-я половина: без 5★": {
+  "en": "1st half: no 5★",
+  "es": "1.ª mitad: sin 5★"
+ },
+ "2-я половина: Весна": {
+  "en": "2nd half: Vesna",
+  "es": "2.ª mitad: Vesna"
+ },
+ "Бонус Анемо урона этажа": {
+  "en": "Uses the floor Anemo bonus",
+  "es": "Aprovecha la bonificación Anemo del piso"
+ },
+ "2-я половина: Варка": {
+  "en": "2nd half: Varka",
+  "es": "2.ª mitad: Varka"
+ },
+ "1-я половина: урон Звёздного блеска +75%": {
+  "en": "1st half: Stellar Glimmer DMG +75%",
+  "es": "1.ª mitad: Daño de Destello Estelar +75%"
+ },
+ "2-я половина: Анемо урон активного персонажа +75%": {
+  "en": "2nd half: active character’s Anemo DMG +75%",
+  "es": "2.ª mitad: Daño Anemo del personaje activo +75%"
+ },
+ "один босс; Электро-щит быстрее всего снимает Звёздный блеск, он же срывает зарядку с Анемо-сферами": {
+  "en": "single boss; Stellar Glimmer strips the Electro ward fastest and also cancels the Anemo-orb charge",
+  "es": "un solo jefe; Destello Estelar quita más rápido la barrera Electro y también cancela la carga con orbes Anemo"
+ },
+ "один босс; запоминает Пиро, Гидро, Электро или Крио, которыми вы бьёте, и призывает звёзды. Разбейте их за 20 с. — босс потеряет HP": {
+  "en": "single boss; records the Pyro, Hydro, Electro or Cryo you hit it with and summons stars. Destroy them within 20s and the boss loses HP",
+  "es": "un solo jefe; registra el Pyro, Hydro, Electro o Cryo con que lo golpeas e invoca estrellas. Destrúyelas en 20 s y el jefe perderá vida"
+ },
+ "один босс; тратит своё HP на щит из девяти слоёв и лечится ударами. Звёздный блеск отключает лечение и сбивает слои, Пиро почти не работает": {
+  "en": "single boss; spends its HP on a nine-layer ward and heals by hitting you. Stellar Glimmer disables the healing and rolls layers back, Pyro is resisted",
+  "es": "un solo jefe; gasta su vida en una barrera de nueve capas y se cura al golpear. Destello Estelar anula la curación y retira capas; resiste Pyro"
+ },
+ "один босс; сразу призывает духа-предка с ледяным щитом. Щит снимают только Пиро и Электро рассеивание, потом волк надолго оглушён": {
+  "en": "single boss; immediately summons an ancestral spirit with an ice ward. Only Pyro and Electro Swirl break it, then the wolf is stunned",
+  "es": "un solo jefe; invoca al instante un espíritu ancestral con barrera de hielo. Solo Torbellino Pyro y Electro la rompen; después el lobo queda aturdido"
+ },
+ "один босс; уязвима к Пиро. Ломайте призванные корни: это прерывает ливень стрел и оглушает её на 13 с.": {
+  "en": "single boss; weak to Pyro. Break the roots she summons: it cancels the arrow shower and stuns her for 13s",
+  "es": "un solo jefe; débil a Pyro. Rompe las raíces que invoca: cancela la lluvia de flechas y la aturde 13 s"
+ },
+ "один босс; бьёт больно, возьмите щит: отражённый им залп оглушает вишапа": {
+  "en": "single boss; hits hard, so bring a shield: reflecting its barrage stuns the vishap",
+  "es": "un solo jefe; pega fuerte, lleva un escudo: reflejar su andanada aturde al dragarto"
+ },
+ "Версия 7.3 — этажи 9–12": {
+  "en": "Version 7.3 — Floors 9–12",
+  "es": "Versión 7.3 — pisos 9–12"
+ },
+ "Благословение Бездны: Звёздный проводник и Звёздное рассеивание дают заряд; на 6 зарядах — ударная волна с истинным уроном (не чаще раза в 6 с.)": {
+  "en": "Blessing of the Abyss: Stellar-Conduct and Stellar Swirl grant a stack; at 6 stacks a shockwave deals True DMG (at most once every 6s)",
+  "es": "Bendición del Abismo: Superconductor Estelar y Torbellino Estelar otorgan un acumulado; con 6 acumulados, una onda expansiva inflige Daño Verdadero (como máximo una vez cada 6 s)"
+ },
+ "Главный выбор: этаж даёт +75% урона Звёздного блеска, щит Даники спасает от лучницы": {
+  "en": "Top pick: the floor gives +75% Stellar Glimmer DMG and Danica’s shield covers you against the archer",
+  "es": "La mejor opción: el piso da +75% de daño de Destello Estelar y el escudo de Dánica protege de la arquera"
+ },
+ "1-я половина: Сандроне": {
+  "en": "1st half: Sandrone",
+  "es": "1.ª mitad: Sandrone"
+ },
+ "Вместо Алёши можно взять Данику: щит вместо лечения": {
+  "en": "Danica can replace Alyosha: a shield instead of healing",
+  "es": "Dánica puede sustituir a Alyosha: escudo en lugar de curación"
+ },
+ "1-я половина: бюджетный Звёздный проводник": {
+  "en": "1st half: budget Stellar-Conduct",
+  "es": "1.ª mitad: Superconductor Estelar económico"
+ },
+ "2-я половина: Сяо": {
+  "en": "2nd half: Xiao",
+  "es": "2.ª mitad: Xiao"
+ },
+ "Сяо почти не уходит с поля и держит +75% Анемо урона, Пиро в отряде нужен против духа волка": {
+  "en": "Xiao barely leaves the field and keeps the +75% Anemo DMG; the Pyro teammates handle the wolf spirit",
+  "es": "Xiao apenas sale del campo y mantiene el +75% de daño Anemo; los Pyro del equipo se encargan del espíritu del lobo"
+ },
+ "2-я половина: Странник": {
+  "en": "2nd half: Wanderer",
+  "es": "2.ª mitad: Trotamundos"
+ },
+ "Щит Чжун Ли помогает против геовишапа": {
+  "en": "Zhongli’s shield helps against the Geovishap",
+  "es": "El escudo de Zhongli ayuda contra el dragarto"
+ },
+ "1-я половина: Звёздный блеск": {
+  "en": "1st half: Stellar Glimmer",
+  "es": "1.ª mitad: Destello Estelar"
+ },
+ "Нужны Крио и Электро или Анемо: этаж даёт +75% урона Звёздного блеска, от него же копится благословение. Эти реакции снимают щит химеры-льва и отключают лечение Бессмертного конструкта.": {
+  "en": "Bring Cryo plus Electro or Anemo: the floor gives +75% Stellar Glimmer DMG, which also builds the blessing. These reactions strip the Winged Lion’s ward and disable the Immortal Construct’s healing.",
+  "es": "Lleva Cryo y Electro o Anemo: el piso da +75% de daño de Destello Estelar, que también acumula la bendición. Estas reacciones quitan la barrera del León Alado y anulan la curación de la Creación Inmortal."
+ },
+ "2-я половина: Анемо-ДД": {
+  "en": "2nd half: Anemo DPS",
+  "es": "2.ª mitad: DPS Anemo"
+ },
+ "Нужен Анемо-ДД на поле: +75% получает только активный персонаж. Обязательно добавьте Пиро или Электро — без их рассеивания не снять щит духа ледникового волка. Против геовишапа пригодится щит.": {
+  "en": "Bring an on-field Anemo DPS: only the active character gets the +75%. Add Pyro or Electro, because only their Swirl breaks the wolf spirit’s ward. A shield helps against the Geovishap.",
+  "es": "Lleva un DPS Anemo en el campo: solo el personaje activo recibe el +75%. Añade Pyro o Electro: solo su Torbellino rompe la barrera del espíritu del lobo. Contra el dragarto viene bien un escudo."
+ },
+ "Версия 7.3": {
+  "en": "Version 7.3",
+  "es": "Versión 7.3"
+ },
+ "Пиро": {
+  "en": "Pyro",
+  "es": "Pyro"
+ },
+ "Всплеск флуктуаций (23 декабря – 2 января): после прохождения на тяжёлой сложности и выше можно тратить смолу на артефакты выбранного подземелья и копить престиж натиска": {
+  "en": "Disturbance Outbreak (December 23 – January 2): after clearing Hard or higher you can spend Resin on artifacts from a chosen domain and earn Dire Prestige",
+  "es": "Brote de perturbación (23 de diciembre – 2 de enero): tras superar Difícil o más puedes gastar resina en artefactos del dominio elegido y acumular prestigio"
+ },
+ "С зловещей сложности персонажа нельзя использовать в двух боях. Звёздный блеск хорош в первых двух, а для третьего приберегите Анемо с Пиро или Электро": {
+  "en": "From Menacing difficulty a character cannot be used in two fights. Stellar Glimmer is good in the first two; save Anemo with Pyro or Electro for the third",
+  "es": "Desde la dificultad Amenazante no se puede usar un personaje en dos combates. Destello Estelar va bien en los dos primeros; reserva Anemo con Pyro o Electro para el tercero"
+ },
+ "Химерный морской зверь": {
+  "en": "Chimeric Shellspinner",
+  "es": "Equinodermo Quimérico Marino"
+ },
+ "Частые удары": {
+  "en": "Frequent hits",
+  "es": "Golpes frecuentes"
+ },
+ "Начинает бой в панцире: все сопротивления резко повышены": {
+  "en": "Starts inside its shell with greatly increased RES to everything",
+  "es": "Empieza dentro de su caparazón, con todas las RES muy aumentadas"
+ },
+ "Каждый полученный удар копит ярость. Крио заполняет шкалу быстрее, а Крио урон Звёздного блеска — быстрее всего": {
+  "en": "Every hit it takes builds Rage. Cryo fills the gauge faster, and Cryo Stellar Glimmer DMG fastest of all",
+  "es": "Cada golpe recibido acumula furia. Cryo llena la barra más rápido, y el daño Cryo de Destello Estelar, más que nada"
+ },
+ "При полной ярости босс крутится по арене с Крио уроном и заканчивает сильным Пиро ударом, после чего раскрывается и теряет сопротивления": {
+  "en": "At full Rage it spins around the arena dealing Cryo DMG, ends with a heavy Pyro hit, then opens up and loses its RES",
+  "es": "Con la furia llena gira por la arena con daño Cryo, termina con un fuerte golpe Pyro y después se abre y pierde sus RES"
+ },
+ "Звёздный блеск во время вращения обрывает атаку: босс теряет 5% HP и сразу раскрывается": {
+  "en": "Stellar Glimmer during the spin cancels it: the boss loses 5% HP and opens up at once",
+  "es": "Destello Estelar durante el giro lo cancela: el jefe pierde un 5% de vida y se abre al instante"
+ },
+ "Важно число ударов, а не их сила: медленные персонажи с редкими большими ударами здесь слабее всего": {
+  "en": "The number of hits matters, not their size: slow characters with rare big hits are the weakest here",
+  "es": "Importa el número de golpes, no su fuerza: los personajes lentos con golpes grandes y escasos son los peores aquí"
+ },
+ "Не тратьте взрывы стихий по закрытому панцирю, берегите их на раскрытие": {
+  "en": "Don’t spend Bursts on the closed shell, save them for when it opens",
+  "es": "No gastes definitivas contra el caparazón cerrado, guárdalas para cuando se abra"
+ },
+ "Анастасия": {
+  "en": "Anastasya",
+  "es": "Anastasia"
+ },
+ "Запирается в ледяном гробу и бьёт Крио уроном по площади. На бесстрашной и безнадёжной впервые делает это около 80% HP, всего до двух раз": {
+  "en": "Seals herself in an ice coffin and deals AoE Cryo DMG. On Fearless and Dire she first does it at about 80% HP, up to twice in total",
+  "es": "Se encierra en un ataúd de hielo e inflige daño Cryo en área. En Intrépida y Funesta lo hace por primera vez hacia el 80% de vida, hasta dos veces"
+ },
+ "Не успели разбить гроб — она лечится. Успели — теряет часть HP, а все её сопротивления падают": {
+  "en": "If the coffin isn’t broken in time she heals. If it is, she loses part of her HP and all her RES drop",
+  "es": "Si no rompes el ataúd a tiempo, se cura. Si lo logras, pierde parte de su vida y bajan todas sus RES"
+ },
+ "На высоких сложностях Звёздный блеск превращает лёд в барьер, который ломается обычным уроном. За него босс теряет ещё до 9% HP": {
+  "en": "On high difficulties Stellar Glimmer turns the ice into a barrier that any damage can break. Breaking it costs the boss up to 9% more HP",
+  "es": "En dificultades altas, Destello Estelar convierte el hielo en una barrera que cualquier daño puede romper. Al romperla, el jefe pierde hasta un 9% más de vida"
+ },
+ "Держите взрывы стихий к моменту, когда появится гроб": {
+  "en": "Have your Bursts ready for when the coffin appears",
+  "es": "Ten las definitivas listas para cuando aparezca el ataúd"
+ },
+ "Если звёздный отряд ушёл в первый бой, берите Пиро: он топит лёд": {
+  "en": "If your Stellar team went to fight 1, bring Pyro: it melts the ice",
+  "es": "Si tu equipo estelar fue al combate 1, lleva Pyro: derrite el hielo"
+ },
+ "Арлекино": {
+  "en": "Arlecchino",
+  "es": "Arlecchino"
+ },
+ "Без звёздных реакций: Пиро топит гроб": {
+  "en": "No Stellar reactions: Pyro melts the coffin",
+  "es": "Sin reacciones estelares: Pyro derrite el ataúd"
+ },
+ "Закалённый в боях ледниковый волк": {
+  "en": "Battle-Hardened Glacial Wolf",
+  "es": "Glaciolobo curtido en batalla"
+ },
+ "Пиро рассеивание": {
+  "en": "Pyro Swirl",
+  "es": "Torbellino Pyro"
+ },
+ "Электро рассеивание": {
+  "en": "Electro Swirl",
+  "es": "Torbellino Electro"
+ },
+ "Призывает духа-предка с ледяным щитом. Пока дух на арене, волк защищён, а дух повторяет его атаки Крио уроном": {
+  "en": "Summons an ancestral spirit with an ice ward. While the spirit is up the wolf is protected, and the spirit repeats its attacks with Cryo DMG",
+  "es": "Invoca un espíritu ancestral con barrera de hielo. Mientras esté presente, el lobo está protegido y el espíritu repite sus ataques con daño Cryo"
+ },
+ "Щит духа снимают только реакции Пиро и Электро рассеивания рядом с ним": {
+  "en": "Only Pyro and Electro Swirl reactions near the spirit deplete its ward",
+  "es": "Solo las reacciones de Torbellino Pyro y Electro cerca del espíritu reducen su barrera"
+ },
+ "На бесстрашной и безнадёжной волк вместо сопротивления получает щит в 300% HP. Когда защита падает, он теряет HP: засчитывается 60% нанесённого Пиро и Анемо урона и 10% остального, но не больше 40% HP": {
+  "en": "On Fearless and Dire the wolf gets a 300% HP ward instead of extra RES. When the protection falls he loses HP: 60% of the Pyro and Anemo DMG dealt and 10% of the rest counts, up to 40% HP",
+  "es": "En Intrépida y Funesta el lobo recibe una barrera del 300% de su vida en vez de RES. Al caer la protección pierde vida: cuenta el 60% del daño Pyro y Anemo infligido y el 10% del resto, hasta un 40% de su vida"
+ },
+ "Одного Анемо мало: сначала наложите на волка Пиро или Электро, затем рассеивайте рядом с духом": {
+  "en": "Anemo alone isn’t enough: apply Pyro or Electro to the wolf first, then Swirl near the spirit",
+  "es": "Anemo solo no basta: aplica primero Pyro o Electro al lobo y luego provoca Torbellino cerca del espíritu"
+ },
+ "Продолжайте бить волка под защитой: урон Пиро и Анемо вернётся ему, когда она спадёт": {
+  "en": "Keep hitting the protected wolf: Pyro and Anemo damage comes back to him when the protection falls",
+  "es": "Sigue golpeando al lobo protegido: el daño Pyro y Anemo le volverá cuando caiga la protección"
+ },
+ "Варка": {
+  "en": "Varka",
+  "es": "Varka"
+ },
+ "Наш вариант: Кадзуха рассеивает Пиро Мавуики": {
+  "en": "Our variant: Kazuha swirls Mavuika’s Pyro",
+  "es": "Nuestra variante: Kazuha dispersa el Pyro de Mavuika"
+ },
+ "Натиск откроется 23 декабря в 10:00 по времени сервера. С зловещей сложности персонажей нельзя повторять: заранее соберите три разных отряда. Страница собрана до старта цикла по официальному анонсу и данным вики — команды уточним после первых прохождений.": {
+  "en": "Stygian Onslaught opens on December 23 at 10:00 server time. From Menacing difficulty characters cannot be repeated: prepare three different teams in advance. This page was put together before the cycle started, from the official announcement and wiki data — we’ll refine the teams after the first clears.",
+  "es": "Conflagración Estigia se abre el 23 de diciembre a las 10:00, hora del servidor. Desde la dificultad Amenazante no se pueden repetir personajes: prepara tres equipos distintos de antemano. La página se preparó antes del inicio del ciclo con el anuncio oficial y datos de la wiki; ajustaremos los equipos tras las primeras partidas."
+ },
+ "Фуриоса, закалённая в боях": {
+  "en": "Furiosa, battle-hardened",
+  "es": "Furiosa, curtida en batalla"
+ },
+ "Лучшая замена сигнатурке: много атаки себе и бонус атаки отряду": {
+  "en": "Best replacement for her signature: lots of ATK for her and an ATK bonus for the party",
+  "es": "La mejor alternativa a su arma exclusiva: mucho ATQ para ella y bono de ATQ al equipo"
+ },
+ "Атака и крит, лучше раскрывается у Даники-ДД": {
+  "en": "ATK and crit, better on a DPS Danica",
+  "es": "ATQ y crítico, rinde más con Dánica de DPS"
+ },
+ "Энергия себе и отряду, пока нет C1": {
+  "en": "Energy for her and the party until C1",
+  "es": "Energía para ella y el equipo hasta C1"
+ },
+ "4 предмета — саппорт: атака отряду и прочнее щит": {
+  "en": "4-piece — support: party ATK and a stronger shield",
+  "es": "4 piezas — apoyo: ATQ al equipo y un escudo más fuerte"
+ },
+ "4 предмета, если Стойкость Миллелита уже занята": {
+  "en": "4-piece, if someone already has Tenacity of the Millelith",
+  "es": "4 piezas, si alguien ya lleva Tenacidad de la Geoarmada"
+ },
+ "4 предмета — только для Даники-ДД на поле": {
+  "en": "4-piece — only for an on-field DPS Danica",
+  "es": "4 piezas — solo para Dánica de DPS en el campo"
+ },
+ "Анастасия и Яэ Мико": {
+  "en": "Anastasya and Yae Miko",
+  "es": "Anastasia y Yae Miko"
+ },
+ "(полное Стремление к чистоте) смена на Данику: «Стремление защищать»": {
+  "en": "(full Will to Cleanse) swap to Danica: Will to Protect",
+  "es": "(determinación purificadora al máximo) cambio a Dánica: Voluntad protectora"
+ },
+ "Пока Даника вне поля, Громовой якорь копит Стремление к чистоте от Электро и Крио ударов активного персонажа. При полном запасе переключение на неё само запускает «Стремление защищать»: удар Звёздным проводником и щит. Взрыв стихии в форме личной охраны повышает атаку отряда на 20 сек.": {
+  "en": "While Danica is off-field, the Storm Anchor builds Will to Cleanse from the active character’s Electro and Cryo hits. When it’s full, swapping to her triggers Will to Protect by itself: a Stellar-Conduct hit and a shield. Her Burst in Royal Guard form raises party ATK for 20s.",
+  "es": "Mientras Dánica está fuera del campo, el ancla truenopreciso acumula determinación purificadora con los golpes Electro y Cryo del personaje activo. Al llenarse, cambiar a ella activa por sí solo Voluntad protectora: un golpe de Superconductor Estelar y un escudo. Su definitiva en forma de guardia imperial sube el ATQ del equipo durante 20 s."
+ },
+ "ДД или баффер Звёздного блеска": {
+  "en": "DPS or Stellar Glimmer buffer",
+  "es": "DPS o apoyo de Destello Estelar"
+ },
+ "Крит. урон и бонус урона — для игры на поле": {
+  "en": "CRIT DMG and a damage bonus, for on-field play",
+  "es": "Daño CRIT y bono de daño, para jugar en el campo"
+ },
+ "4★ для «Любви»: шанс крита и урон Звёздного блеска отряду": {
+  "en": "4★ for Love: CRIT Rate and party Stellar Glimmer DMG",
+  "es": "4★ para Amor: Prob. CRIT y daño de Destello Estelar al equipo"
+ },
+ "Для «Любви»: баффы отряду": {
+  "en": "For Love: party buffs",
+  "es": "Para Amor: mejoras al equipo"
+ },
+ "4 предмета — лучший из сетов до 7.3": {
+  "en": "4-piece — the best pre-7.3 set",
+  "es": "4 piezas — el mejor conjunto anterior a la 7.3"
+ },
+ "4 предмета — для «Любви»": {
+  "en": "4-piece — for Love",
+  "es": "4 piezas — para Amor"
+ },
+ "Звёздный проводник с Яэ Мико": {
+  "en": "Stellar-Conduct with Yae Miko",
+  "es": "Superconductor Estelar con Yae Miko"
+ },
+ "«Любовь» — баффер": {
+  "en": "Love — buffer",
+  "es": "Amor — apoyo"
+ },
+ "Q «За новый мир»": {
+  "en": "Q To the New World",
+  "es": "Q Para el nuevo mundo"
+ },
+ "Анастасия: «Эдикт Бледной звезды: Триумф»": {
+  "en": "Anastasya: Palestar Edict: Triumph",
+  "es": "Anastasia: Edicto Estrellalbina: Triunfo"
+ },
+ "Время Венца останавливается, он дополнительно бьёт уроном реакции, а урон Звёздного блеска отряда растёт на 30% (10 уровень). Уйдя с поля, Анастасия запечатывает себя; когда Печать закончится, доступен «Триумф».": {
+  "en": "The Crown’s timer stops, it deals extra reaction damage, and party Stellar Glimmer DMG rises by 30% (level 10). Leaving the field, Anastasya Seals herself; Triumph becomes available when the Seal ends.",
+  "es": "El tiempo de la sacrocorona se detiene, inflige daño de reacción adicional y el daño de Destello Estelar del equipo sube un 30% (nivel 10). Al salir del campo, Anastasia se sella; cuando termina el sello, puede usar Triunfo."
+ },
+ "Q «Вечная ночь уступает рассвету»": {
+  "en": "Q The Evernight Yields to Dawn",
+  "es": "Q Amanecer de la noche eterna"
+ },
+ "«Эдикт Бледной звезды: Истребление» × 3": {
+  "en": "Palestar Edict: Doom × 3",
+  "es": "Edicto Estrellalbina: Condena × 3"
+ },
+ "Взрыв стихии запечатывает до трёх союзников, Анастасия бьёт копьём одна. Когда Печать закончится, доступно «Истребление» из трёх атак.": {
+  "en": "Her Burst Seals up to three allies and Anastasya fights alone with the spear. When the Seal ends, the three-hit Doom becomes available.",
+  "es": "Su definitiva sella hasta a tres aliados y Anastasia lucha sola con la lanza. Cuando termina el sello, puede usar Condena, de tres ataques."
+ },
+ "Fandom — Витая Бездна, 16.12.2026": {
+  "en": "Fandom — Spiral Abyss, 2026-12-16",
+  "es": "Fandom — Abismo en Espiral, 16/12/2026"
+ },
+ "GameMarket — этаж 12": {
+  "en": "GameMarket — Floor 12",
+  "es": "GameMarket — piso 12"
+ },
+ "Sportskeeda — отряды": {
+  "en": "Sportskeeda — teams",
+  "es": "Sportskeeda — equipos"
+ },
+ "Обзор событий версии 7.3 — Выпуск I": {
+  "en": "Version 7.3 Events Preview — Phase I",
+  "es": "Eventos de la versión 7.3 — I"
  }
 }

@@ -1,18 +1,18 @@
 ---
 ---
 
-**In short:** a 7.3 5★ Electro sword user for Stellar-Conduct. Off-field, her anchor follows up Electro and Cryo hits from the active character with coordinated attacks and builds Excitement points. At full Excitement, Danica comes in with Entrance E2 and becomes the Guardian Maid: a shield on the active character and a party ATK buff from her Burst.
+**In short:** a 7.3 5★ Electro claymore user for Stellar-Conduct. Off-field, her Storm Anchor follows up Electro and Cryo hits from the active character with coordinated attacks and builds Will to Cleanse. At full Will to Cleanse, Danica comes in with Will to Protect and takes the Maid: Royal Guard form: a shield on the active character and a party ATK buff from her Burst.
 
-**Why she matters:** enemies around the anchor lose 15% Electro RES, and in Radiance (the Polestar Field) another 15% Electro and 30% Cryo RES. Her passive also raises the party's base Stellar-Conduct DMG from her ATK (0.7% per 100 ATK, up to 14% at 2000 ATK).
+**Why she matters:** enemies near the anchor lose 15% Electro RES, and in a Polestar Field another 15% Electro and 30% Cryo RES. Her passive also raises the party's base Stellar-Conduct DMG from her ATK: 0.7% per 100 ATK, up to 14% at 2000 ATK.
 
-**Stats:** everything into ATK — the shield, ATK buff, reaction bonus and constellations all depend on it. Energy Recharge matters until C1: her Burst costs 60.
+**Stats:** everything into ATK — the shield, the ATK buff and the reaction bonus all depend on it. At level 10 her Burst gives the party 10% of her ATK (400 at most): that's +250 at 2500 ATK. Energy Recharge matters until C1, since her Burst costs 60.
 
-**Signature sword** (5★, 741 base ATK, 16.5% ATK): +16% ATK; her Electro hits apply Imperial Edict to the enemy for 15s — +20% Stellar-Conduct DMG from the active character. When Danica triggers the reaction or hits with it, the edict strengthens: another +16% ATK for her and +20% reaction damage for the active character. It works off-field too, so it's a buff for the whole team. It will be added to the site's database with 7.3.
+**Signature weapon** — the claymore Torrents of Spring (5★, ATK substat), her best option. It gives +16% ATK, and Danica's Electro hits raise the active character's Stellar-Conduct DMG by 20% for 15s. When she deals damage with the reaction herself, the effect strengthens: another +16% ATK for her and +20% reaction DMG for the active character. It works off-field too. The site's weapon database doesn't have it yet.
 
-**The new 4★ sword from 7.3** (45.9% Energy Recharge) also suits her: after 5s off-field it gives +20% ATK and a 280% ATK strike when she comes on field (once every 14s), and the effect only ends after 10s on field. It fits the "come in with Entrance E2, swap out" playstyle and covers energy before C1.
+**Free option:** the 4★ claymore Blazing Lionfang (Energy Recharge) from a version 7.3 event that starts on December 31. After 5s off-field it gives +20% ATK and a 280% ATK strike when she comes on field, once every 14s. It fits the "come in, shield, swap out" playstyle.
 
-**Second form:** as the Battle Maid she becomes an on-field DPS with anchor attacks and On-Field E2. It's viable at C6, but until then Danica is stronger as a support.
+**Second form:** played on-field, Danica uses Will to Purge and becomes the Cleaner, which is a DPS role. Without constellations she is stronger as a support.
 
-**Constellations:** C1 solves energy and strengthens both form buffs, C2 (Banquet Toast) sharply raises the whole party's reaction damage, C4 gives energy to the others. The best stopping points are C2 and C4.
+**Constellations:** C1 gives 20 Energy per special Skill and doubles the party ATK buff, C2 adds 10 empowered Stellar-Conduct hits for everyone in the party (+80% of Danica's ATK per hit), C4 restores Energy to the others, C6 elevates reaction DMG by 15%. C2 is the best stopping point.
 
-Everything is based on leaks: weapons, artifacts and teams are picked from her kit, and multipliers and weapon type may change by release.
+Talents and multipliers are checked against the 7.3 release. The weapon and artifact order follows the first post-release guides and may still be refined.
