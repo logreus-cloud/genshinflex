@@ -36,6 +36,7 @@ external:
     url: https://keqingmains.com/q/wanderer-quickguide/
     author: KQM
     lang: en
+authors: [Arisa]
 ---
 
 Краткий билд по данным сообщества: роль — главный дд, порядок вариантов — от лучшего к запасному. Подробный разбор ещё не написан.
