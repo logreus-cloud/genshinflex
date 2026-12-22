@@ -30,9 +30,9 @@ substats: ["Шанс / Крит. урон", "HP %", "Восст. энергии"
 teams:
   - name: "Пар (Ху Тао)"
     members: [hu-tao, xingqiu, yelan, zhongli]
-  - name: "Квикбум (Аль-Хайтам)"
+  - name: "Квикблум (Аль-Хайтам)"
     members: [alhaitham, xingqiu, yelan, kuki-shinobu]
-  - name: "Цветение (Нилу)"
+  - name: "Бутонизация (Нилу)"
     members: [nilou, yelan, nahida, sangonomiya-kokomi]
 sources:
   - title: genshin.gg

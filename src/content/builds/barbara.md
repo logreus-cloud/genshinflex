@@ -26,7 +26,7 @@ mainStats:
   circlet: "Бонус лечения"
 substats: ["HP %", "HP", "Восст. энергии"]
 teams:
-  - name: "Цветение (Нилу)"
+  - name: "Бутонизация (Нилу)"
     members: [nilou, xingqiu, nahida, barbara]
   - name: "Заморозка (Аяка)"
     members: [kamisato-ayaka, shenhe, barbara, kaedehara-kazuha]

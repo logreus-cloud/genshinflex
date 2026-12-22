@@ -22,7 +22,7 @@ substats: ["Восст. энергии", "Мастерство стихий", "�
 teams:
   - name: "Лунный кристалл Цзы Бай"
     members: [zibai, aino, gorou, illuga]
-  - name: "Лунный кристалл с Коломбиной (Бездна 7.0)"
+  - name: "Лунный кристалл с Коломбиной"
     members: [zibai, linnea, illuga, columbina]
 sources:
   - title: genshin.gg

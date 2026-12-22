@@ -15,7 +15,7 @@ weapons:
   - slug: favonius-sword
     note: "Энергия команде"
   - slug: harbinger-of-dawn
-    note: "3★, при высоком шансе крита"
+    note: "3★: держите HP выше 90%, тогда даёт шанс крита"
 artifacts:
   - sets: [disenchantment-in-deep-shadow]
     note: "4 предмета — в командах Звёздного проводника"

@@ -12,5 +12,3 @@
 **Constellations:** signature weapon first, constellations after. The strongest is C2: it instantly gives max stacks and +40% ATK. C1 adds one more sword use per stance and reaction damage; C6 adds a new, stronger form of the sword.
 
 **Weaknesses:** outside Stellar Swirl Vesna barely works, and her damage relies heavily on supports — without Odette and a Cryo ally she drops off noticeably.
-
-**In endgame right now:** the first half of Abyss Floor 12 boosts Swirl and Stellar Swirl — this is her content.

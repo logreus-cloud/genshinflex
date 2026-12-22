@@ -10,5 +10,3 @@
 **Compañeros:** Yae Miko es su mejor aplicadora Electro, sobre todo en C1. Alyosha en C6 y Beidou en C6 son apoyos Electro fuertes. Odette potencia las reacciones Estelares. Equipo económico: Beidou, Sacarosa y Qiqi.
 
 **Constelaciones:** primero el arma exclusiva. Las constelaciones más notables son C1 (daño de reacciones Estelares) y C2 (Daño CRIT); C6 es otra gran mejora.
-
-**En el endgame ahora:** recomendada para la primera mitad del piso 12 del Abismo en lugar del Torbellino Estelar; en el Teatro de esta temporada es Invitada Especial.

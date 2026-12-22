@@ -5,7 +5,7 @@ updated: 2026-09-28
 patch: "7.1"
 weapons:
   - slug: hymn-of-the-maelstrom
-    note: "Сигнатурка, есть на баннере оружия 7.1"
+    note: "Сигнатурка"
   - slug: thrilling-tales-of-dragon-slayers
     note: "Лучший бесплатный вариант: HP и бафф следующему персонажу"
   - slug: everlasting-moonglow

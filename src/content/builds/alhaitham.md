@@ -28,7 +28,7 @@ substats: ["Восст. энергии", "Шанс / Крит. урон", "Ма�
 teams:
   - name: "Катализ (Аль-Хайтам)"
     members: [alhaitham, yae-miko, kuki-shinobu, nahida]
-  - name: "Квикбум (Аль-Хайтам)"
+  - name: "Квикблум (Аль-Хайтам)"
     members: [alhaitham, xingqiu, kuki-shinobu, nahida]
 sources:
   - title: genshin.gg

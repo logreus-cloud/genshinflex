@@ -28,7 +28,7 @@ substats: ["Восст. энергии", "Шанс / Крит. урон", "Си�
 teams:
   - name: "Сверхпроводник (Фремине)"
     members: [freminet, xingqiu, fischl, zhongli]
-  - name: "Гиперцветение (Фремине)"
+  - name: "Вегетация (Фремине)"
     members: [freminet, xingqiu, kuki-shinobu, traveler-dendro]
 sources:
   - title: genshin.gg

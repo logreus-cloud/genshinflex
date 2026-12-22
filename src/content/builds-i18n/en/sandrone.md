@@ -10,5 +10,3 @@
 **Partners:** Yae Miko is her best Electro applier, especially at C1. C6 Alyosha and C6 Beidou are strong Electro supports. Odette boosts Stellar reactions. Budget team: Beidou, Sucrose and Qiqi.
 
 **Constellations:** signature weapon first. The most noticeable constellations are C1 (Stellar reaction DMG) and C2 (Crit DMG); C6 is another big boost.
-
-**In endgame right now:** recommended for the first half of Abyss Floor 12 instead of Stellar Swirl; in this season's Theater she's a Special Guest.

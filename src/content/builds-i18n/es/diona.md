@@ -12,5 +12,3 @@
 **Constelaciones:** C1 devuelve 15 de energía tras la definitiva: un buen punto para invertir poco. C2 comparte el escudo con los aliados cercanos. C6 da a los personajes en la niebla +200 de Maestría Elemental con más del 50 % de Vida y +30 % de curación recibida con menos del 50 %: un gran refuerzo para equipos de reacciones.
 
 **Puntos débiles:** el campo de su definitiva no se mueve, lo que es incómodo contra enemigos móviles o grandes. Su propio daño es bajo, así que no sustituye a un DPS fuera del campo.
-
-**En los gachapones:** Diona es una de las 4★ de la primera fase de 7.1 (hasta el 13 de octubre): buen momento para conseguir sus constelaciones.

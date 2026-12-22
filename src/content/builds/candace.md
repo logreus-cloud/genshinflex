@@ -28,7 +28,7 @@ substats: ["Восст. энергии", "HP %", "HP"]
 teams:
   - name: "Заморозка (Аяка)"
     members: [kamisato-ayaka, shenhe, candace, kaedehara-kazuha]
-  - name: "Цветение (Нилу)"
+  - name: "Бутонизация (Нилу)"
     members: [nilou, candace, nahida, sangonomiya-kokomi]
 sources:
   - title: genshin.gg

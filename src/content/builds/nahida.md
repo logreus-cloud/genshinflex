@@ -26,7 +26,7 @@ mainStats:
   circlet: "Мастерство стихий"
 substats: ["Восст. энергии", "Мастерство стихий", "Шанс / Крит. урон"]
 teams:
-  - name: "Цветение (Нилу)"
+  - name: "Бутонизация (Нилу)"
     members: [nilou, lauma, nahida, sangonomiya-kokomi]
   - name: "Катализ (Аль-Хайтам)"
     members: [alhaitham, yae-miko, kuki-shinobu, nahida]

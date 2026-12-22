@@ -30,7 +30,7 @@ teams:
     members: [hu-tao, xingqiu, thoma, kaedehara-kazuha]
   - name: "Пар (Ёимия)"
     members: [yoimiya, xingqiu, sucrose, thoma]
-  - name: "Бутонизация (Тома)"
+  - name: "Цветение (Тома)"
     members: [thoma, fischl, sangonomiya-kokomi, nahida]
 sources:
   - title: genshin.gg

@@ -28,7 +28,7 @@ substats: ["HP %", "Восст. энергии", "HP"]
 teams:
   - name: "Катализ (Аль-Хайтам)"
     members: [alhaitham, fischl, yae-miko, yaoyao]
-  - name: "Цветение (Нилу)"
+  - name: "Бутонизация (Нилу)"
     members: [nilou, xingqiu, nahida, yaoyao]
 sources:
   - title: genshin.gg

@@ -30,7 +30,7 @@ teams:
     members: [neuvillette, furina, xilonen, kaedehara-kazuha]
   - name: "Заряд (Нёвиллет)"
     members: [neuvillette, fischl, zhongli, kaedehara-kazuha]
-  - name: "Гиперцветение (Нёвиллет)"
+  - name: "Вегетация (Нёвиллет)"
     members: [neuvillette, nahida, kuki-shinobu, zhongli]
 sources:
   - title: genshin.gg

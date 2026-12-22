@@ -26,7 +26,7 @@ mainStats:
   circlet: "HP %"
 substats: ["HP %", "HP", "Восст. энергии"]
 teams:
-  - name: "Цветение (Нилу)"
+  - name: "Бутонизация (Нилу)"
     members: [nilou, lauma, nahida, sangonomiya-kokomi]
 sources:
   - title: genshin.gg

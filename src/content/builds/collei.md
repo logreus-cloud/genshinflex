@@ -26,7 +26,7 @@ mainStats:
   circlet: "Шанс / Крит. урон"
 substats: ["Восст. энергии", "Шанс / Крит. урон", "Сила атаки % / Мастерство стихий"]
 teams:
-  - name: "Цветение (Нилу)"
+  - name: "Бутонизация (Нилу)"
     members: [nilou, collei, nahida, sangonomiya-kokomi]
   - name: "Обострение (Кэ Цин)"
     members: [keqing, fischl, collei, kaedehara-kazuha]

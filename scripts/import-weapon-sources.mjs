@@ -1,6 +1,7 @@
 // Где взять оружие: поле «Источник» с официальной вики HoYoLAB (wiki.hoyolab.com) на трёх языках.
 // Пишет src/data/generated/weapon-sources.json: { слаг: { ru, en, es } }. Запуск: npm run import:sources
 import { readFileSync, writeFileSync } from 'node:fs';
+import { normalizeSource } from './lib/data-fixes.mjs';
 
 const API = 'https://sg-wiki-api.hoyolab.com/hoyowiki/genshin/wapi';
 const STATIC = 'https://sg-wiki-api-static.hoyolab.com/hoyowiki/genshin/wapi';
@@ -46,18 +47,47 @@ async function source(id, lang) {
   return null;
 }
 
+const OUT = 'src/data/generated/weapon-sources.json';
 const weapons = JSON.parse(readFileSync('src/data/generated/weapons.en.json', 'utf8'));
-const bySim = new Map(weapons.map((w) => [key(w.nameEn), w.slug]));
-const entries = await list();
-const result = {};
-let missing = 0;
-for (const e of entries) {
-  const slug = bySim.get(key(e.name));
-  if (!slug) continue;
-  const row = {};
-  for (const [code, lang] of Object.entries(LANGS)) { row[code] = await source(e.entry_page_id, lang); await sleep(120); }
-  // Нет перевода — показываем английский текст
-  if (row.en) result[slug] = { ru: row.ru ?? row.en, en: row.en, es: row.es ?? row.en }; else missing++;
+
+function addFallbackOverrides(target) {
+  for (const w of weapons) {
+    if (target[w.slug]) continue;
+    const fixed = normalizeSource(w.slug, null);
+    if (fixed) target[w.slug] = fixed;
+  }
 }
-writeFileSync('src/data/generated/weapon-sources.json', JSON.stringify(result, null, 1));
-console.log(`источники: ${Object.keys(result).length} из ${weapons.length} оружий, без поля «Источник»: ${missing}`);
+
+if (process.argv.includes('--normalize')) {
+  const current = JSON.parse(readFileSync(OUT, 'utf8'));
+  const result = {};
+  for (const [slug, row] of Object.entries(current)) {
+    const fixed = normalizeSource(slug, row);
+    if (fixed) result[slug] = fixed;
+  }
+  addFallbackOverrides(result);
+  writeFileSync(OUT, JSON.stringify(result, null, 1));
+  console.log(`источники (--normalize): ${Object.keys(result).length} из ${weapons.length} оружий`);
+} else {
+  const bySim = new Map(weapons.map((w) => [key(w.nameEn), w.slug]));
+  const entries = await list();
+  const result = {};
+  const noSource = new Set();
+  for (const e of entries) {
+    const slug = bySim.get(key(e.name));
+    if (!slug) continue;
+    const row = {};
+    for (const [code, lang] of Object.entries(LANGS)) { row[code] = await source(e.entry_page_id, lang); await sleep(120); }
+    const fixed = normalizeSource(slug, row);
+    if (fixed) {
+      result[slug] = fixed;
+      noSource.delete(slug);
+    } else if (!result[slug]) {
+      noSource.add(slug);
+    }
+  }
+  addFallbackOverrides(result);
+  const missing = [...noSource].filter((s) => !result[s]).length;
+  writeFileSync(OUT, JSON.stringify(result, null, 1));
+  console.log(`источники: ${Object.keys(result).length} из ${weapons.length} оружий, без поля «Источник»: ${missing}`);
+}

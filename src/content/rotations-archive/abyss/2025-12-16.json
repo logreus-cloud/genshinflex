@@ -145,7 +145,15 @@
           "name": "Зал 11-2",
           "halves": [
             {
-              "enemies": []
+              "enemies": [
+                {
+                  "id": "Cryo Specter"
+                },
+                {
+                  "id": "Hydro Specter"
+                }
+              ],
+              "note": "30 врагов"
             },
             {
               "enemies": [

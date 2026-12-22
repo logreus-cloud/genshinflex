@@ -120,9 +120,11 @@ const characters = [
       splash: img(c.images?.filename_gachaSplash ?? (element ? 'UI_Gacha_AvatarImg_PlayerGirl' : null)),
       // У Путешественника одна внешность на все стихии — различаем по иконке элементального навыка
       emblem: element ? img(ti.filename_combat2) : null,
+      // В genshin-db крит персонажей включает базу (5%/50%), а восст. энергии — без базовых 100%
       stats: CHAR_LEVELS.map((l) => {
         const s = at(c.stats, l);
-        return { level: l, hp: round(s.hp, 0), atk: round(s.attack, 0), def: round(s.defense, 0), sub: statValue(s.specialized, c.substatType) };
+        const sub = (s.specialized ?? 0) + (c.substatType === 'FIGHT_PROP_CHARGE_EFFICIENCY' ? 1 : 0);
+        return { level: l, hp: round(s.hp, 0), atk: round(s.attack, 0), def: round(s.defense, 0), sub: statValue(sub, c.substatType) };
       }),
       substatPercent: !FLAT.has(c.substatType),
       talents: {

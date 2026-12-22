@@ -28,7 +28,7 @@ substats: ["Шанс / Крит. урон", "Сила атаки %", "Восст
 teams:
   - name: "Сверхпроводник (Синь Янь)"
     members: [xinyan, fischl, rosaria, bennett]
-  - name: "Моно-Пиро (Синь Янь)"
+  - name: "Перегрузка (Синь Янь)"
     members: [xinyan, fischl, xiangling, kaedehara-kazuha]
 sources:
   - title: genshin.gg

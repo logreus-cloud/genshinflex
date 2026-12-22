@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "items": [
     {
       "id": "ann-22090",
@@ -13,6 +13,18 @@
         "es": "Detalles de la versión 7.3"
       },
       "version": "7.3"
+    },
+    {
+      "id": "ann-21168",
+      "kind": "event",
+      "start": "2026-12-21T05:00",
+      "end": "2027-01-26T03:59",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/40da7ab1ce17afd008e7a10c6ee6e67b_3372052251159312794_transformed.jpg",
+      "title": {
+        "en": "Stygian Onslaught",
+        "ru": "Мрачный натиск",
+        "es": "Evento «Conflagración estigia»"
+      }
     },
     {
       "id": "ann-22044",
@@ -29,7 +41,7 @@
     {
       "id": "ann-22039",
       "kind": "event",
-      "start": "2026-12-14T05:00",
+      "start": "2026-12-16T00:00",
       "end": "2027-01-26T14:59",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e56eefd79d6dfb55a4899aac18d37c31_2798811161843866994_transformed.jpg",
       "title": {
@@ -41,7 +53,7 @@
     {
       "id": "ann-22040",
       "kind": "event",
-      "start": "2026-12-14T05:00",
+      "start": "2026-12-16T00:00",
       "end": "2027-01-27T00:00",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/201cb9f3c97af1db36194b8e763933d8_1743451726318575394_transformed.jpg",
       "title": {
@@ -53,7 +65,7 @@
     {
       "id": "ann-22041",
       "kind": "event",
-      "start": "2026-12-14T05:00",
+      "start": "2026-12-16T00:00",
       "end": "2026-12-30T23:59",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
       "title": {
@@ -65,7 +77,7 @@
     {
       "id": "ann-22042",
       "kind": "event",
-      "start": "2026-12-14T05:00",
+      "start": "2026-12-16T00:00",
       "end": "2027-01-25T03:59",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/a88a99e2bf9c6aaeff0cb47ff282c963_720440476232388931_transformed.jpg",
       "title": {
@@ -77,7 +89,7 @@
     {
       "id": "ann-20661",
       "kind": "event",
-      "start": "2026-12-14T05:00",
+      "start": "2026-12-16T00:00",
       "end": "2027-01-27T00:00",
       "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/233c6a90dce605704bba99efe3583062_580634854721065214.jpg",
       "title": {

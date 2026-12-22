@@ -16,8 +16,6 @@ artifacts:
     note: "4 предмета"
   - sets: [golden-troupe, thundering-fury]
     note: "2 + 2"
-  - sets: [golden-troupe, thundersoother]
-    note: "2 + 2"
   - sets: [golden-troupe, a-day-carved-from-rising-winds]
     note: "2 + 2"
 mainStats:

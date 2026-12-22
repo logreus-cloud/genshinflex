@@ -27,7 +27,7 @@ talents: [burst, skill]
 teams:
   - name: "Звёздный проводник Сайно"
     members: [cyno, odette, yae-miko, qiqi]
-  - name: "Звёздный проводник Сандроне (Бездна 7.0)"
+  - name: "Звёздный проводник Сандроне"
     members: [sandrone, odette, qiqi, yae-miko]
   - name: "Сяо"
     members: [xiao, faruzan, bennett, qiqi]

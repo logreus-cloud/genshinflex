@@ -26,7 +26,7 @@ substats: ["Шанс / Крит. урон", "Защита %", "Восст. эн�
 teams:
   - name: "Лунный кристалл"
     members: [zibai, aino, gorou, linnea]
-  - name: "Лунный кристалл с Коломбиной (Бездна 7.0)"
+  - name: "Лунный кристалл с Коломбиной"
     members: [zibai, linnea, illuga, columbina]
 sources:
   - title: genshin.gg

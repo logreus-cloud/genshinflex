@@ -28,9 +28,9 @@ substats: ["Восст. энергии", "Сила атаки %", "Шанс кр
 teams:
   - name: "Заморозка (Ризли)"
     members: [wriothesley, charlotte, xingqiu, kaedehara-kazuha]
-  - name: "Гиперцветение (Шарлотта)"
+  - name: "Вегетация (Шарлотта)"
     members: [charlotte, furina, nahida, raiden-shogun]
-  - name: "Бутонизация (Тома)"
+  - name: "Цветение (Тома)"
     members: [thoma, charlotte, xingqiu, nahida]
 sources:
   - title: genshin.gg

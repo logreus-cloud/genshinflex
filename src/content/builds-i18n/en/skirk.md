@@ -14,5 +14,3 @@
 **Constellations:** Skirk is complete at C0. The most noticeable first step is C1: every absorbed Rift summons a crystal blade dealing 500% of her ATK. C2 gives +10 Subtlety and +70% ATK after Havoc: Extinction. C6 adds coordinated attacks and damage reduction.
 
 **Weaknesses:** she only works in Freeze with Hydro and Cryo, and her best teams rely on the expensive 5★ Escoffier and Furina. New players will need time to get used to the mode and to absorbing Rifts on time.
-
-**On the banners:** Skirk returns in the second phase of 7.1, from October 13, together with Escoffier and her sword Azurelight.

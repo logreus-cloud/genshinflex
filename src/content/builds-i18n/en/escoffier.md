@@ -14,5 +14,3 @@
 **Constellations:** signature weapon or C1 first. C1 is one of the strongest constellations for Freeze: with four Hydro and Cryo characters, the whole team gets +60% Cryo Crit DMG. C2 adds damage to allies' Cryo attacks, C6 adds extra parfaits from the active character's attacks.
 
 **Weaknesses:** outside Hydro/Cryo teams her RES shred almost disappears, and Escoffier becomes an ordinary healer with off-field damage.
-
-**On the banners:** Escoffier returns in the second phase of 7.1, from October 13, together with Skirk and her polearm Symphonist of Scents.

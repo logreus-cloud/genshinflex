@@ -55,10 +55,6 @@
   "en": "3★, budget",
   "es": "3★, económica"
  },
- "3★, при высоком шансе крита": {
-  "en": "3★, with high Crit Rate",
-  "es": "3★, con Prob. CRIT alta"
- },
  "4 предмета — альтернатив нет": {
   "en": "4-piece — no real alternatives",
   "es": "4 piezas: sin alternativas reales"
@@ -103,7 +99,7 @@
   "en": "4-piece, for Quicken",
   "es": "4 piezas, para Aceleración"
  },
- "4 предмета, для Квикбума": {
+ "4 предмета, для Квикблума": {
   "en": "4-piece, for Quickbloom",
   "es": "4 piezas, para Quickbloom"
  },
@@ -307,10 +303,6 @@
   "en": "Neuvillette hypercarry",
   "es": "Hipercarry de Neuvillette"
  },
- "Гиперцветение Нилу": {
-  "en": "Nilou Hyperbloom",
-  "es": "Hyperbloom de Nilou"
- },
  "Главный / внефилдовый ДД, батарея энергии": {
   "en": "Main / off-field DPS, energy battery",
   "es": "DPS principal / fuera de campo, batería de energía"
@@ -339,7 +331,7 @@
   "en": "Lunar-Bloom main DPS",
   "es": "DPS principal de Florecimiento Lunar"
  },
- "Главный ДД, Обострение / Квикбум": {
+ "Главный ДД, Обострение / Квикблум": {
   "en": "Main DPS, Aggravate / Quickbloom",
   "es": "DPS principal, Intensificación / Quickbloom"
  },
@@ -375,7 +367,7 @@
   "en": "For Quicken",
   "es": "Para Aceleración"
  },
- "Драйвер Цветения": {
+ "Драйвер Бутонизации": {
   "en": "Bloom driver",
   "es": "Activador de Florecimiento"
  },
@@ -459,10 +451,6 @@
   "en": "Sandrone Stellar-Conduct",
   "es": "Superconductor Estelar de Sandrone"
  },
- "Звёздный проводник Сандроне (Бездна 7.0)": {
-  "en": "Sandrone Stellar-Conduct (Abyss 7.0)",
-  "es": "Superconductor Estelar de Sandrone (Abismo 7.0)"
- },
  "Звёздный проводник с Бэй Доу": {
   "en": "Stellar-Conduct with Beidou",
   "es": "Superconductor Estelar con Beidou"
@@ -507,11 +495,11 @@
   "en": "Each extra roster member grants +2 Blessing levels",
   "es": "Cada miembro extra del elenco otorga +2 niveles de Bendición"
  },
- "Квикбум": {
+ "Квикблум": {
   "en": "Quickbloom",
   "es": "Quickbloom"
  },
- "Квикбум Сайно": {
+ "Квикблум Сайно": {
   "en": "Cyno Quickbloom",
   "es": "Quickbloom de Cyno"
  },
@@ -559,10 +547,6 @@
   "en": "Lunar-Bloom",
   "es": "Florecimiento Lunar"
  },
- "Лунная бутонизация (Бездна 7.0)": {
-  "en": "Lunar-Bloom (Abyss 7.0)",
-  "es": "Florecimiento Lunar (Abismo 7.0)"
- },
  "Лунная бутонизация Нефер": {
   "en": "Nefer Lunar-Bloom",
   "es": "Florecimiento Lunar de Nefer"
@@ -574,10 +558,6 @@
  "Лунный заряд": {
   "en": "Lunar-Charged",
   "es": "Electrocargado Lunar"
- },
- "Лунный заряд (Бездна 7.0)": {
-  "en": "Lunar-Charged (Abyss 7.0)",
-  "es": "Electrocargado Lunar (Abismo 7.0)"
  },
  "Лунный заряд Флинса": {
   "en": "Flins Lunar-Charged",
@@ -595,9 +575,9 @@
   "en": "Zibai Lunar-Crystallize",
   "es": "Cristalización Lunar de Zibai"
  },
- "Лунный кристалл с Коломбиной (Бездна 7.0)": {
-  "en": "Lunar-Crystallize with Columbina (Abyss 7.0)",
-  "es": "Cristalización Lunar con Columbina (Abismo 7.0)"
+ "Лунный кристалл с Коломбиной": {
+  "en": "Lunar-Crystallize with Columbina",
+  "es": "Cristalización Lunar con Columbina"
  },
  "Лучший 4★, на R5": {
   "en": "Best 4★, at R5",
@@ -755,7 +735,7 @@
   "en": "Highest base ATK",
   "es": "El ATQ base más alto"
  },
- "Саппорт / лечение, Гиперцветение": {
+ "Саппорт / лечение, Вегетация": {
   "en": "Support / healing, Hyperbloom",
   "es": "Apoyo / curación, Hyperbloom"
  },
@@ -775,7 +755,7 @@
   "en": "Moonsign support, DEF scaling",
   "es": "Apoyo de Presagio lunar, escala con DEF"
  },
- "Саппорт Лунной бутонизации и Цветения": {
+ "Саппорт Лунной бутонизации и Бутонизации": {
   "en": "Lunar-Bloom and Bloom support",
   "es": "Apoyo de Florecimiento Lunar y Florecimiento"
  },
@@ -822,10 +802,6 @@
  "Сигнатурка Одетты, почти не уступает": {
   "en": "Odette's signature, nearly as good",
   "es": "Arma exclusiva de Odette, casi igual de buena"
- },
- "Сигнатурка, есть на баннере оружия 7.1": {
-  "en": "Signature, on the 7.1 weapon banner",
-  "es": "Arma exclusiva, en el gachapón de armas 7.1"
  },
  "Сигнатурка, лучший вариант": {
   "en": "Signature, best option",
@@ -883,11 +859,11 @@
   "en": "Battle-Hardened Chimeric Burrowbeast",
   "es": "Bestia Quimérica Terralanzadera (curtida)"
  },
- "Цветение Нилу": {
+ "Бутонизация Нилу": {
   "en": "Nilou Bloom",
   "es": "Florecimiento de Nilou"
  },
- "Цветение Нилу с Кокоми": {
+ "Бутонизация Нилу с Кокоми": {
   "en": "Nilou Bloom with Kokomi",
   "es": "Florecimiento de Nilou con Kokomi"
  },
@@ -1779,10 +1755,6 @@
   "en": "Support: shield, healing and Cryo",
   "es": "Apoyo: escudo, curación y Cryo"
  },
- "Сигнатурка, есть на баннере оружия 7.1 (фаза 2)": {
-  "en": "Signature, on the 7.1 weapon banner (phase 2)",
-  "es": "Arma exclusiva, en el gachapón de armas 7.1 (fase 2)"
- },
  "Лучший 4★": {
   "en": "Best 4★",
   "es": "La mejor 4★"
@@ -1871,7 +1843,7 @@
   "en": "Tap E. During Seven-Phase Flash her Q is free and absorbs Void Rifts; the Charged Attack absorbs the next one. Don't cut the combo before the fifth hit: it has the biggest multiplier.",
   "es": "E con toque. Durante la distorsión heptafásica su Q es gratuita y absorbe las fisuras del vacío; el ataque cargado absorbe la siguiente. No cortes la cadena antes del quinto golpe: tiene el mayor multiplicador."
  },
- "Навык — каждый раз по откату: кулинарный мек бьёт с поля. Взрыв стихии — когда отряду нужно лечение; после него Эскофье ещё 9 сек. лечит активного персонажа.": {
+ "Навык — каждый раз по откату: кулинарный мек бьёт вне поля. Взрыв стихии — когда отряду нужно лечение; после него Эскофье ещё 9 сек. лечит активного персонажа.": {
   "en": "Use the Skill on cooldown: the Cooking Mek attacks off-field. Use the Burst when the team needs healing; afterwards Escoffier keeps healing the active character for 9 s.",
   "es": "Usa la habilidad cada vez que se recargue: el mecachef ataca fuera del campo. Usa la definitiva cuando el equipo necesite curación; después Escoffier sigue curando al personaje activo durante 9 s."
  },
@@ -1963,7 +1935,7 @@
   "en": "Masterstroke",
   "es": "Maestro estratega"
  },
- "Пиро саб-ДД с поля": {
+ "Пиро саб-ДД вне поля": {
   "en": "Off-field Pyro sub DPS",
   "es": "DPS secundario Pyro fuera del campo"
  },
@@ -1995,7 +1967,7 @@
   "en": "Q first so Fanfare starts building right away. Her Ousia Skill summons the Salon Members: they attack and drain the team's HP, which also grants Fanfare. Bring a healer: without healing, Fanfare builds slowly and HP drops.",
   "es": "Q primero para que la algarabía empiece a acumularse enseguida. Su habilidad en usía invoca a los miembros del salón: atacan y consumen Vida del equipo, lo que también da algarabía. Lleva un sanador: sin curación, la algarabía sube despacio y la Vida cae."
  },
- "Второе E — Утверждение чистоты, затем Q призывает Дракона белого пламени. Он бьёт с поля и снижает сопротивление, когда отряд вызывает Горение, Перегрузку или Пиро-рассеивание.": {
+ "Второе E — Утверждение чистоты, затем Q призывает Дракона белого пламени. Он бьёт вне поля и снижает сопротивление, когда отряд вызывает Горение, Перегрузку или Пиро-рассеивание.": {
   "en": "The second E is Confirmation of Purity, then Q summons the Dragon of White Flame. It attacks off-field and shreds RES when the team triggers Burning, Overloaded or Pyro Swirl.",
   "es": "La segunda E es Confirmación de la pureza; después Q invoca al dragón alboflamígero. Ataca fuera del campo y reduce la RES cuando el equipo provoca Quemadura, Sobrecarga o Torbellino Pyro."
  },
@@ -2527,7 +2499,7 @@
   "en": "First Half: Characters' Electro-Charged DMG increased by 200% and Lunar-Charged DMG increased by 75%.",
   "es": "1.ª mitad: el daño de Electrocargado de los personajes aumenta un 200 % y el de Electrocargado Lunar, un 75 %."
  },
- "2-я половина: урон Цветения персонажей увеличен на 200%, урон Лунной бутонизации — на 75%.": {
+ "2-я половина: урон Бутонизации персонажей увеличен на 200%, урон Лунной бутонизации — на 75%.": {
   "en": "Second Half: Characters' Bloom DMG increased by 200% and Lunar-Bloom DMG increased by 75%.",
   "es": "2.ª mitad: el daño de Florecimiento de los personajes aumenta un 200 % y el de Florecimiento Lunar, un 75 %."
  },
@@ -2535,7 +2507,7 @@
   "en": "Blessing “Abundant”: When a character triggers Dendro-related reactions, a shockwave will be released at the opponent's position, dealing True DMG. This effect can be triggered once every 3s.",
   "es": "Bendición «Abundant»: cuando un personaje provoca una reacción con Dendro, se libera una onda expansiva en la posición del enemigo que inflige daño verdadero. Como máximo una vez cada 3 s."
  },
- "1-я половина: урон Цветения персонажей увеличен на 200%, урон Лунной бутонизации — на 75%.": {
+ "1-я половина: урон Бутонизации персонажей увеличен на 200%, урон Лунной бутонизации — на 75%.": {
   "en": "First Half: Characters' Bloom DMG increased by 200% and Lunar-Bloom DMG increased by 75%.",
   "es": "1.ª mitad: el daño de Florecimiento de los personajes aumenta un 200 % y el de Florecimiento Lunar, un 75 %."
  },
@@ -2991,9 +2963,9 @@
   "en": "Mitya with Sucrose",
   "es": "Mitya con Sacarosa"
  },
- "Звёздный проводник без новых персонажей": {
-  "en": "Stellar-Conduct without new characters",
-  "es": "Superconductor Estelar sin personajes nuevos"
+ "Звёздный проводник с Сахарозой": {
+  "en": "Stellar-Conduct with Sucrose",
+  "es": "Superconductor Estelar con Sacarosa"
  },
  "Бесплатный отряд с Алёшей": {
   "en": "Free team with Alyosha",
@@ -3747,17 +3719,17 @@
   "en": "Plunging attacks",
   "es": "Ataques descendentes"
  },
- "Без Цзы Бай основным Гео-ДД возьмите Навию, Нин Гуан или Итто, а лечение — у Беннета": {
-  "en": "Without Zibai, use Navia, Ningguang or Itto as the main Geo DPS and Bennett for healing",
-  "es": "Sin Zibai, usa a Navia, Ningguang o Itto como DPS Geo principal y a Bennett para curar"
+ "Без Цзы Бай основным Гео-ДД возьмите Навию, Нин Гуан или Итто, а для лечения — Шилонен или Барбару": {
+  "en": "Without Zibai, use Navia, Ningguang or Itto as the main Geo DPS and Xilonen or Barbara for healing",
+  "es": "Sin Zibai, usa a Navia, Ningguang o Itto como DPS Geo principal y a Xilonen o Bárbara para curar"
  },
  "Бейте только цели с наградой — остальные враги лишь отнимают время": {
   "en": "Hit only the bounty targets — other enemies just waste time",
   "es": "Ataca solo a los objetivos con recompensa: el resto solo te hace perder tiempo"
  },
- "Беннет закрывает лечение до полного HP": {
-  "en": "Bennett covers the healing to full HP",
-  "es": "Bennett se encarga de curar hasta la Vida máx."
+ "Шилонен закрывает лечение до полного HP": {
+  "en": "Xilonen covers the healing to full HP",
+  "es": "Xilonen se encarga de curar hasta la Vida máx."
  },
  "Беннета и Арлекино из стартового состава лучше сберечь до этого акта": {
   "en": "Save opening characters Bennett and Arlecchino for this act",
@@ -3975,9 +3947,9 @@
   "en": "Pyro — against the Icebound Reflections",
   "es": "Pyro — contra los Reflejos Congelados"
  },
- "Пневма у Нёвиллета в заряженной атаке": {
-  "en": "Neuvillette's Pneuma comes from his Charged Attack",
-  "es": "Neuvillette aplica Pneuma con su Ataque Cargado"
+ "Пневма у Нёвиллета в элементальном навыке": {
+  "en": "Neuvillette's Pneuma comes from his Elemental Skill",
+  "es": "Neuvillette aplica Pneuma con su Habilidad Elemental"
  },
  "Победить 2 цели за 120 с. Звезда — за 80 с.": {
   "en": "Defeat 2 targets in 120 s. Star — within 80 s.",
@@ -4494,5 +4466,25 @@
  "Обзор событий версии 7.3 — Выпуск I": {
   "en": "Version 7.3 Events Preview — Phase I",
   "es": "Eventos de la versión 7.3 — I"
+ },
+ "3★: держите HP выше 90%, тогда даёт шанс крита": {
+  "en": "3★: keep HP above 90% to get its CRIT Rate",
+  "es": "3★: mantén la Vida por encima del 90% para obtener su Prob. CRIT"
+ },
+ "Сигнатурка: крит. урон и МС. Ради урона отряда сначала лучше C1 и C2": {
+  "en": "Signature: CRIT DMG and EM. For party damage, get C1 and C2 first",
+  "es": "Arma exclusiva: Daño CRIT y Maestría Elemental. Para el daño del equipo, mejor primero C1 y C2"
+ },
+ "30 врагов": {
+  "en": "30 enemies",
+  "es": "30 enemigos"
+ },
+ "1-я половина: урон элементального навыка персонажей увеличен на 75%.": {
+  "en": "First Half: Character Elemental Skill DMG increased by 75%.",
+  "es": "1.ª mitad: el daño de la Habilidad Elemental de los personajes aumenta un 75 %."
+ },
+ "2-я половина: все персонажи получают 75% бонус Пиро урона.": {
+  "en": "Second Half: All characters gain a 75% Pyro DMG Bonus.",
+  "es": "2.ª mitad: todos los personajes obtienen un 75 % de bono de Daño Pyro."
  }
 }

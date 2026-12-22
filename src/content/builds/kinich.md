@@ -30,7 +30,7 @@ teams:
     members: [kinich, xiangling, bennett, emilie]
   - name: "Горение (Кинич)"
     members: [kinich, xiangling, bennett, furina]
-  - name: "Бутонизация (Кинич)"
+  - name: "Цветение (Кинич)"
     members: [kinich, xingqiu, bennett, thoma]
 sources:
   - title: genshin.gg

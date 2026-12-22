@@ -23,10 +23,10 @@ artifacts:
 mainStats:
   sands: "HP % / Восст. энергии"
   goblet: "HP %"
-  circlet: "HP"
+  circlet: "HP %"
 substats: ["Восст. энергии", "HP %", "HP"]
 teams:
-  - name: "Квикбум (Сайно)"
+  - name: "Квикблум (Сайно)"
     members: [cyno, xingqiu, nahida, baizhu]
   - name: "Обострение (Сайно)"
     members: [cyno, fischl, baizhu, kaedehara-kazuha]

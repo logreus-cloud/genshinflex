@@ -12,17 +12,17 @@
  "starsealed-edict": {
   "ru": "Эксклюзивное оружие молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "breezeborne-refrain": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "winter-s-heavy-heart": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Gachapon Promocional"
+  "es": "Gachapón Promocional"
  },
  "silver-light": {
   "ru": "Событие версии 7.1 «Среброкрылая птица на пути к луне»",
@@ -32,7 +32,7 @@
  "new-bough": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Gachapon Promocional"
+  "es": "Gachapón Promocional"
  },
  "hymn-of-the-maelstrom": {
   "ru": "Эксклюзивное оружие Молитвы события",
@@ -52,7 +52,7 @@
  "covenant-of-frost-and-snow": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "clash-of-kings": {
   "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
@@ -62,7 +62,7 @@
  "echoes-of-the-heart": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "frostbreath": {
   "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
@@ -82,7 +82,7 @@
  "blade-of-atonement": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "heretic-s-molten-blade": {
   "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
@@ -92,17 +92,17 @@
  "emberwell": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "exaiphanes-blade": {
   "ru": "Безжалостный мороз",
   "en": "Great Deeds on the Tundra",
-  "es": "Avanzando la misión de arconte \"Frio eterno y cruel\""
+  "es": "Avanzando la misión de arconte \"Frío eterno y cruel\""
  },
  "whitelake-frostfeather": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "a-teaspoon-of-transcendence": {
   "ru": "Эксклюзивное оружие Молитвы события",
@@ -125,17 +125,17 @@
   "es": "Gachapón"
  },
  "gest-of-the-mighty-wolf": {
-  "ru": "Экслюзивное оружие Молитвы события",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
   "es": "Gachapón «Encarnación divina»"
  },
  "nocturne-s-curtain-call": {
-  "ru": "Экслюзивное оружие Молитвы события",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
   "es": "Gachapón"
  },
  "lightbearing-moonshard": {
-  "ru": "Экслюзивное оружие Молитвы события",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
   "es": "Gachapón"
  },
@@ -152,7 +152,7 @@
  "athame-artis": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "reliquary-of-truth": {
   "ru": "Эксклюзивное оружие Молитвы события",
@@ -222,7 +222,7 @@
  "fractured-halo": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "azurelight": {
   "ru": "Эксклюзивное оружие Молитвы события",
@@ -305,42 +305,42 @@
   "es": "Banner promocional de armas limitado"
  },
  "chain-breaker": {
-  "ru": "Forged",
+  "ru": "Кузница",
   "en": "Forged",
   "es": "Forja"
  },
  "ring-of-yaxche": {
-  "ru": "Forged",
+  "ru": "Кузница",
   "en": "Forged",
   "es": "Forja"
  },
  "ash-graven-drinking-horn": {
-  "ru": "Version 5.0 Event - Traces of Artistry",
+  "ru": "Событие версии 5.0 («Traces of Artistry»)",
   "en": "Version 5.0 Event - Traces of Artistry",
   "es": "Obtenible en el evento «Rastreando lo diverso» durante la versión 5.0"
  },
  "footprint-of-the-rainbow": {
-  "ru": "Forged",
+  "ru": "Кузница",
   "en": "Forged",
   "es": "Forja"
  },
  "earth-shaker": {
-  "ru": "Forged",
+  "ru": "Кузница",
   "en": "Forged",
   "es": "Forja"
  },
  "flute-of-ezpitzal": {
-  "ru": "Forged",
+  "ru": "Кузница",
   "en": "Forged",
   "es": "Forja"
  },
  "surf-s-up": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
   "es": "Banner promocional de armas limitado"
  },
  "fang-of-the-mountain-king": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
   "es": "Banner promocional de armas limitado"
  },
@@ -352,47 +352,47 @@
  "cloudforged": {
   "ru": "Событие версии 4.7 «Моделирование взаимного повышения безопасности»",
   "en": "Version 4.7 Event - Mutual Security Enhancing Simulation",
-  "es": "Version 4.7 Event - Mutual Security Enhancing Simulation"
+  "es": "Evento de la versión 4.7 («Mutual Security Enhancing Simulation»)"
  },
  "absolution": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "silvershower-heartstrings": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "crimson-moon-s-semblance": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "dialogues-of-the-desert-sages": {
-  "ru": "Version 4.5 Event - Alchemical Ascension",
+  "ru": "Событие версии 4.5 («Alchemical Ascension»)",
   "en": "Version 4.5 Event - Alchemical Ascension",
-  "es": "Version 4.5 Event - Alchemical Ascension"
+  "es": "Evento de la versión 4.5 («Alchemical Ascension»)"
  },
  "uraku-misugiri": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "crane-s-echoing-call": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "ultimate-overlord-s-mega-magic-sword": {
   "ru": "Событие версии 4.3 «Розы и мушкеты»",
   "en": "Version 4.3 Event - Roses and Muskets",
-  "es": "Version 4.3 Event - Roses and Muskets"
+  "es": "Evento de la versión 4.3 («Roses and Muskets»)"
  },
  "verdict": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "sword-of-narzissenkreuz": {
   "ru": "World Quest Series - In the Wake of Narcissus; Act IV - Rowboat's Wake",
@@ -400,354 +400,354 @@
   "es": "World Quest Series - In the Wake of Narcissus; Act IV - Rowboat's Wake"
  },
  "splendor-of-tranquil-waters": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "cashflow-supervision": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "tome-of-the-eternal-flow": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "ballad-of-the-boundless-blue": {
   "ru": "Событие версии 4.1 «Поэзия вод»",
   "en": "Version 4.1 Event - Waterborne Poetry",
-  "es": "Version 4.1 Event - Waterborne Poetry"
+  "es": "Evento de la versión 4.1 («Waterborne Poetry»)"
  },
  "range-gauge": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "prospector-s-drill": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "portable-power-saw": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "the-dockhand-s-assistant": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "sacrificial-jade": {
-  "ru": "Battle Pass - Gnostic Hymn; BP Bounty",
+  "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
   "en": "Battle Pass - Gnostic Hymn; BP Bounty",
-  "es": "Battle Pass - Gnostic Hymn; BP Bounty"
+  "es": "Pase de Batalla"
  },
  "scion-of-the-blazing-sun": {
-  "ru": "Battle Pass - Gnostic Hymn; BP Bounty",
+  "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
   "en": "Battle Pass - Gnostic Hymn; BP Bounty",
-  "es": "Battle Pass - Gnostic Hymn; BP Bounty"
+  "es": "Pase de Batalla"
  },
  "ballad-of-the-fjords": {
-  "ru": "Battle Pass - Gnostic Hymn; BP Bounty",
+  "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
   "en": "Battle Pass - Gnostic Hymn; BP Bounty",
-  "es": "Battle Pass - Gnostic Hymn; BP Bounty"
+  "es": "Pase de Batalla"
  },
  "talking-stick": {
-  "ru": "Battle Pass - Gnostic Hymn; BP Bounty",
+  "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
   "en": "Battle Pass - Gnostic Hymn; BP Bounty",
-  "es": "Battle Pass - Gnostic Hymn; BP Bounty"
+  "es": "Pase de Batalla"
  },
  "wolf-fang": {
-  "ru": "Battle Pass - Gnostic Hymn; BP Bounty",
+  "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
   "en": "Battle Pass - Gnostic Hymn; BP Bounty",
-  "es": "Battle Pass - Gnostic Hymn; BP Bounty"
+  "es": "Pase de Batalla"
  },
  "fleuve-cendre-ferryman": {
   "ru": "Обмен в Ассоциации рыболовов Фонтейна",
   "en": "Exchange at the Fontaine Fishing Association",
-  "es": "Exchange at the Fontaine Fishing Association"
+  "es": "Intercambio en la Asociación de Pesca (Fontaine)"
  },
  "flowing-purity": {
   "ru": "Ковка",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "song-of-stillness": {
   "ru": "Ковка",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "rightful-reward": {
   "ru": "Ковка",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "tidal-shadow": {
   "ru": "Ковка",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "finale-of-the-deep": {
   "ru": "Ковка",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "the-first-great-magic": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "ibis-piercer": {
-  "ru": "Version 3.7 Event - Duel! The Summoners' Summit!",
+  "ru": "Событие версии 3.7 («Duel! The Summoners' Summit!»)",
   "en": "Version 3.7 Event - Duel! The Summoners' Summit!",
-  "es": "Version 3.7 Event - Duel! The Summoners' Summit!"
+  "es": "Evento de la versión 3.7 («Duel! The Summoners' Summit!»)"
  },
  "jadefall-s-splendor": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "beacon-of-the-reed-sea": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "mailed-flower": {
-  "ru": "Version 3.5 Event - Windblume's Breath",
+  "ru": "Событие версии 3.5 («Windblume's Breath»)",
   "en": "Version 3.5 Event - Windblume's Breath",
-  "es": "Version 3.5 Event - Windblume's Breath"
+  "es": "Evento de la versión 3.5 («Windblume's Breath»)"
  },
  "light-of-foliar-incision": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "tulaytullah-s-remembrance": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "toukabou-shigure": {
-  "ru": "Version 3.3 Event - Akitsu Kimodameshi",
+  "ru": "Событие версии 3.3 («Akitsu Kimodameshi»)",
   "en": "Version 3.3 Event - Akitsu Kimodameshi",
-  "es": "Version 3.3 Event - Akitsu Kimodameshi"
+  "es": "Evento de la versión 3.3 («Akitsu Kimodameshi»)"
  },
  "a-thousand-floating-dreams": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "wandering-evenstar": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "xiphos-moonlight": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "key-of-khaj-nisut": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "staff-of-the-scarlet-sands": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "makhaira-aquamarine": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "missive-windspear": {
   "ru": "Событие версии 3.1 «О балладах и кубках»",
   "en": "Version 3.1 Event - Of Ballads and Brews",
-  "es": "Version 3.1 Event - Of Ballads and Brews"
+  "es": "Evento de la versión 3.1 («Of Ballads and Brews»)"
  },
  "forest-regalia": {
-  "ru": "Forged",
+  "ru": "Кузница",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "king-s-squire": {
-  "ru": "Forged",
+  "ru": "Кузница",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "fruit-of-fulfillment": {
-  "ru": "Forged",
+  "ru": "Кузница",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "moonpiercer": {
-  "ru": "Forged",
+  "ru": "Кузница",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "sapwood-blade": {
-  "ru": "Forged",
+  "ru": "Кузница",
   "en": "Forged",
-  "es": "Forged"
+  "es": "Forja"
  },
  "end-of-the-line": {
-  "ru": "Exchange at the Sumeru Fishing Association",
+  "ru": "Обмен в Ассоциации рыболовов (Сумеру)",
   "en": "Exchange at the Sumeru Fishing Association",
-  "es": "Exchange at the Sumeru Fishing Association"
+  "es": "Intercambio en la Asociación de Pesca (Sumeru)"
  },
  "hunter-s-path": {
-  "ru": "Event Wish Exclusive",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Event Wish Exclusive"
+  "es": "Gachapón promocional"
  },
  "kagotsurube-isshin": {
   "ru": "Задание легенд Кадзухи «Рыжий клён. Глава I. Странная безлюдная дорога»",
   "en": "Kaedehara Kazuha's Story Quest; Acer Palmatum Chapter: Act I - A Strange and Friendless Road",
-  "es": "Inazuma"
+  "es": "Kaedehara Kazuha's Story Quest; Acer Palmatum Chapter: Act I - A Strange and Friendless Road"
  },
  "fading-twilight": {
   "ru": "Событие версии 2.7 «Опасная тропа»",
   "en": "Version 2.7 Event - Perilous Trail",
-  "es": "Liyue"
+  "es": "Evento de la versión 2.7 («Perilous Trail»)"
  },
  "aqua-simulacra": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Liyue"
+  "es": "Gachapón promocional"
  },
  "dragonspine-spear": {
   "ru": "Кузница",
   "en": "Forged; World Quest - The Festering Fang",
-  "es": "Mondstadt"
+  "es": "Forja; World Quest - The Festering Fang"
  },
  "black-tassel": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "blackcliff-longsword": {
   "ru": "Обмен Звёздного блеска в магазине Паймон",
   "en": "Paimon's Bargains - Starglitter Exchange",
-  "es": "Liyue"
+  "es": "Tienda de Paimon"
  },
  "blackcliff-agate": {
   "ru": "Обмен Звёздного блеска в магазине Паймон",
   "en": "Paimon's Bargains - Starglitter Exchange",
-  "es": "Liyue"
+  "es": "Tienda de Paimon"
  },
  "blackcliff-slasher": {
   "ru": "Обмен Звёздного блеска в магазине Паймон",
   "en": "Paimon's Bargains - Starglitter Exchange",
-  "es": "Liyue"
+  "es": "Tienda de Paimon"
  },
  "blackcliff-warbow": {
   "ru": "Обмен Звёздного блеска в магазине Паймон",
   "en": "Paimon's Bargains - Starglitter Exchange",
-  "es": "Liyue"
+  "es": "Tienda de Paimon"
  },
  "blackcliff-pole": {
   "ru": "Обмен Звёздного блеска в магазине Паймон",
   "en": "Paimon's Bargains - Starglitter Exchange",
-  "es": "Liyue"
+  "es": "Tienda de Paimon"
  },
  "the-black-sword": {
   "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
   "en": "Battle Pass - Gnostic Hymn; BP Bounty",
-  "es": "Mondstadt"
+  "es": "Pase de Batalla"
  },
  "harbinger-of-dawn": {
   "ru": "Молитвы",
   "en": "Wish; Pavo Ocellus Chapter: Act I - Secret Pirate Treasure; Quest - Kaeya's Gain",
-  "es": "Mondstadt"
+  "es": "Gachapón; Pavo Ocellus Chapter: Act I - Secret Pirate Treasure; Quest - Kaeya's Gain"
  },
  "raven-bow": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "magic-guide": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "thundering-pulse": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Inazuma"
+  "es": "Gachapón promocional"
  },
  "skyrider-sword": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "skyrider-greatsword": {
   "ru": "Сундуки",
   "en": "Chests (Liyue); Guyun Stone Forest, Liyue",
-  "es": "Liyue"
+  "es": "Cofres (Liyue); Guyun Stone Forest, Liyue"
  },
  "aquila-favonia": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "windblume-ode": {
   "ru": "Событие версии 1.4 «Приглашение ветряных цветов»",
   "en": "Version 1.4 Event - Invitation of Windblume",
-  "es": "Mondstadt"
+  "es": "Evento de la versión 1.4 («Invitation of Windblume»)"
  },
  "mistsplitter-reforged": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Inazuma"
+  "es": "Gachapón promocional"
  },
  "snow-tombed-starsilver": {
   "ru": "Кузница",
-  "en": "Mondstadt",
-  "es": "Mondstadt"
+  "en": "Forged",
+  "es": "Forja"
  },
  "rainslasher": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "sword-of-descension": {
   "ru": "Внутриигровая почта \"PlayStation Network\"",
   "en": "PS4/PS5 Exclusive Mail Rewards; Accessible on PC/Mobile via Cross Save",
-  "es": "Mondstadt"
+  "es": "PS4/PS5 Exclusive Mail Rewards; Accessible on PC/Mobile via Cross Save"
  },
  "amos-bow": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "iron-sting": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Liyue"
+  "es": "Forja"
  },
  "ferrous-shadow": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "halberd": {
   "ru": "Сундуки Ли Юэ",
   "en": "Chests (Liyue)",
-  "es": "Liyue"
+  "es": "Cofres (Liyue)"
  },
  "compound-bow": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Liyue"
+  "es": "Forja"
  },
  "the-bell": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "cinnabar-spindle": {
   "ru": "Событие версии 2.3 «Белая пыль и снежная тень»",
@@ -757,272 +757,272 @@
  "redhorn-stonethresher": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Inazuma"
+  "es": "Gachapón promocional"
  },
  "vortex-vanquisher": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Liyue"
+  "es": "Gachapón promocional"
  },
  "prototype-amber": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Liyue"
+  "es": "Forja"
  },
  "prototype-crescent": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Liyue"
+  "es": "Forja"
  },
  "prototype-starglitter": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Liyue"
+  "es": "Forja"
  },
  "prototype-rancour": {
   "ru": "Кузница",
   "en": "Forged; Adventure Rank 10 Reward; Version 1.2 - Version 2.0 Event: Stellar Reunion",
-  "es": "Liyue"
+  "es": "Forja; Adventure Rank 10 Reward; Version 1.2 - Version 2.0 Event: Stellar Reunion"
  },
  "prototype-archaic": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Liyue"
+  "es": "Forja"
  },
  "oathsworn-eye": {
   "ru": "Событие версии 2.5 «Подношение врат трёх миров»",
   "en": "Version 2.5 Event - Three Realms Gateway Offering",
-  "es": "Inazuma"
+  "es": "Evento de la versión 2.5 («Three Realms Gateway Offering»)"
  },
  "thrilling-tales-of-dragon-slayers": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "favonius-lance": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "favonius-codex": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "favonius-warbow": {
   "ru": "Молитвы",
   "en": "Wish; Archon Quest Prologue: Act III - Song of the Dragon and Freedom; Quest - A Long Shot",
-  "es": "Mondstadt"
+  "es": "Gachapón; Archon Quest Prologue: Act III - Song of the Dragon and Freedom; Quest - A Long Shot"
  },
  "favonius-greatsword": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "favonius-sword": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "luxurious-sea-lord": {
   "ru": "Событие версии 2.1 «Лунное утешение»",
   "en": "Version 2.1 Event - Moonlight Merriment",
-  "es": "Liyue"
+  "es": "Evento de la versión 2.1 («Moonlight Merriment»)"
  },
  "serpent-spine": {
   "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
   "en": "Battle Pass - Gnostic Hymn; BP Bounty",
-  "es": "Liyue"
+  "es": "Pase de Batalla"
  },
  "engulfing-lightning": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Inazuma"
+  "es": "Gachapón promocional"
  },
  "the-viridescent-hunt": {
   "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
   "en": "Battle Pass - Gnostic Hymn; BP Bounty",
-  "es": "Mondstadt"
+  "es": "Pase de Batalla"
  },
  "freedom-sworn": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Mondstadt"
+  "es": "Gachapón promocional"
  },
  "festering-desire": {
   "ru": "Событие версии 1.2 «Принц мела и дракон»",
   "en": "Version 1.2 Event - The Chalk Prince and the Dragon",
-  "es": "Mondstadt"
+  "es": "Evento de la versión 1.2 («The Chalk Prince and the Dragon»)"
  },
  "emerald-orb": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "the-stringless": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "elegy-for-the-end": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Mondstadt"
+  "es": "Gachapón promocional"
  },
  "the-flute": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "sacrificial-fragments": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "sacrificial-bow": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "sacrificial-greatsword": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "sacrificial-sword": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "sharpshooter-s-oath": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "kagura-s-verity": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Inazuma"
+  "es": "Gachapón promocional"
  },
  "primordial-jade-cutter": {
-  "ru": "Молитвы",
+  "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Liyue"
+  "es": "Gachapón promocional"
  },
  "hamayumi": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Inazuma"
+  "es": "Forja"
  },
  "white-iron-greatsword": {
   "ru": "Сундуки",
   "en": "Chests (Mondstadt)",
-  "es": "Mondstadt"
+  "es": "Cofres (Mondstadt)"
  },
  "hakushin-ring": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Inazuma"
+  "es": "Forja"
  },
  "white-tassel": {
   "ru": "Сундуки Ли Юэ",
   "en": "Chests (Liyue)",
-  "es": "Liyue"
+  "es": "Cofres (Liyue)"
  },
  "whiteblind": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Liyue"
+  "es": "Forja"
  },
  "twin-nephrite": {
   "ru": "Сундуки",
   "en": "Chests (Liyue)",
-  "es": "Liyue"
+  "es": "Cofres (Liyue)"
  },
  "wolf-s-gravestone": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "the-widsith": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "crescent-pike": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Liyue"
+  "es": "Forja"
  },
  "haran-geppaku-futsu": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Inazuma"
+  "es": "Gachapón promocional"
  },
  "bloodtainted-greatsword": {
   "ru": "Молитва",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "katsuragikiri-nagamasa": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Inazuma"
+  "es": "Forja"
  },
  "song-of-broken-pines": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Mondstadt"
+  "es": "Gachapón promocional"
  },
  "mouun-s-moon": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Inazuma"
+  "es": "Gachapón promocional"
  },
  "dark-iron-sword": {
   "ru": "Поговорить с Острым Чэнем в гавани Ли Юэ; Обычный сундук в зале Ваншань",
   "en": "Chen the Sharp (Dialogue Reward)",
-  "es": "Liyue"
+  "es": "Chen the Sharp (Dialogue Reward)"
  },
  "the-alley-flash": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Mondstadt"
+  "es": "Gachapón promocional"
  },
  "wine-and-song": {
   "ru": "Эксклюзивное оружие молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Mondstadt"
+  "es": "Gachapón promocional"
  },
  "alley-hunter": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Mondstadt"
+  "es": "Gachapón promocional"
  },
  "eye-of-perception": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "the-unforged": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Liyue"
+  "es": "Gachapón promocional"
  },
  "traveler-s-handy-sword": {
   "ru": "Сундуки",
   "en": "Chests (Mondstadt); Archon Quest Prologue: Act I - The Outlander Who Caught the Wind; Quest - Crash Course",
-  "es": "Mondstadt"
+  "es": "Cofres (Mondstadt); Archon Quest Prologue: Act I - The Outlander Who Caught the Wind; Quest - Crash Course"
  },
  "wavebreaker-s-fin": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Inazuma"
+  "es": "Gachapón promocional"
  },
  "summit-shaper": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Liyue"
+  "es": "Gachapón promocional"
  },
  "predator": {
   "ru": "Внутриигровая почта \"PlayStation Network\"",
@@ -1032,196 +1032,201 @@
  "staff-of-homa": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Liyue"
+  "es": "Gachapón promocional"
  },
  "akuoumaru": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Inazuma"
+  "es": "Gachapón promocional"
  },
  "calamity-queller": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Liyue"
+  "es": "Gachapón promocional"
  },
  "frostbearer": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Mondstadt"
+  "es": "Forja"
  },
  "slingshot": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "rust": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "otherworldly-story": {
   "ru": "Сундуки",
   "en": "Chests (Mondstadt); Archon Quest Prologue: Act I - The Outlander Who Caught the Wind; Quest - Sparks Amongst the Pages",
-  "es": "Mondstadt"
+  "es": "Cofres (Mondstadt); Archon Quest Prologue: Act I - The Outlander Who Caught the Wind; Quest - Sparks Amongst the Pages"
  },
  "mitternachts-waltz": {
   "ru": "Эксклюзивное оружие молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Mondstadt"
+  "es": "Gachapón promocional"
  },
  "memory-of-dust": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Liyue"
+  "es": "Gachapón promocional"
  },
  "royal-bow": {
   "ru": "Обмен Звёздного блеска в магазине Паймон",
   "en": "Paimon's Bargains - Starglitter Exchange",
-  "es": "Mondstadt"
+  "es": "Tienda de Paimon"
  },
  "royal-longsword": {
   "ru": "Обмен Звёздного блеска в магазине Паймон",
   "en": "Paimon's Bargains - Starglitter Exchange",
-  "es": "Mondstadt"
+  "es": "Tienda de Paimon"
  },
  "royal-grimoire": {
   "ru": "Обмен Звёздного блеска в магазине Паймон",
   "en": "Paimon's Bargains - Starglitter Exchange",
-  "es": "Mondstadt"
+  "es": "Tienda de Paimon"
  },
  "royal-spear": {
   "ru": "Обмен Звёздного блеска в магазине Паймон",
   "en": "Paimon's Bargains - Starglitter Exchange",
-  "es": "Mondstadt"
+  "es": "Tienda de Paimon"
  },
  "royal-greatsword": {
   "ru": "Обмен Звёздного блеска в магазине Паймон",
   "en": "Paimon's Bargains - Starglitter Exchange",
-  "es": "Mondstadt"
+  "es": "Tienda de Paimon"
  },
  "skyward-spine": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "skyward-harp": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "skyward-atlas": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "skyward-blade": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "skyward-pride": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "amenoma-kageuchi": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Inazuma"
+  "es": "Forja"
  },
  "lost-prayer-to-the-sacred-winds": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Mondstadt"
+  "es": "Gachapón"
  },
  "dodoco-tales": {
   "ru": "Событие версии 1.6 «Лето! Остров? Приключение!»",
   "en": "Version 1.6 Event - Midsummer Island Adventure",
-  "es": "Mondstadt"
+  "es": "Evento de la versión 1.6 («Midsummer Island Adventure»)"
  },
  "kitain-cross-spear": {
   "ru": "Кузница",
   "en": "Forged",
-  "es": "Inazuma"
+  "es": "Forja"
  },
  "primordial-jade-winged-spear": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "fillet-blade": {
   "ru": "Сундуки",
   "en": "Chests (Liyue)",
-  "es": "Liyue"
+  "es": "Cofres (Liyue)"
  },
  "recurve-bow": {
   "ru": "Сундуки",
   "en": "Chests (Mondstadt); Archon Quest Prologue: Act I - The Outlander Who Caught the Wind; Quest - Going Upon the Breeze",
-  "es": "Mondstadt"
+  "es": "Cofres (Mondstadt); Archon Quest Prologue: Act I - The Outlander Who Caught the Wind; Quest - Going Upon the Breeze"
  },
  "lithic-spear": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Liyue"
+  "es": "Gachapón promocional"
  },
  "lithic-blade": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Liyue"
+  "es": "Gachapón promocional"
  },
  "lion-s-roar": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "dragon-s-bane": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "solar-pearl": {
   "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
   "en": "Battle Pass - Gnostic Hymn; BP Bounty",
-  "es": "Liyue"
+  "es": "Pase de Batalla"
  },
  "cool-steel": {
   "ru": "Сундуки; Молитвы",
   "en": "Wish; Chests (Mondstadt)",
-  "es": "Mondstadt"
+  "es": "Gachapón; Cofres (Mondstadt)"
  },
  "deathmatch": {
   "ru": "Выбираемая награда при достижении 30 уровня боевого пропуска (Жемчужный гимн)",
   "en": "Battle Pass - Gnostic Hymn; BP Bounty",
-  "es": "Mondstadt"
+  "es": "Pase de Batalla"
  },
  "polar-star": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "-"
+  "es": "Gachapón promocional"
  },
  "messenger": {
   "ru": "Сундуки",
   "en": "Chests (Liyue)",
-  "es": "Liyue"
+  "es": "Cofres (Liyue)"
  },
  "debate-club": {
   "ru": "Молитвы",
   "en": "Wish",
-  "es": "Liyue"
+  "es": "Gachapón"
  },
  "everlasting-moonglow": {
   "ru": "Эксклюзивное оружие Молитвы события",
   "en": "Event Wish Exclusive",
-  "es": "Inazuma"
+  "es": "Gachapón promocional"
  },
  "mappa-mare": {
   "ru": "Кузница",
   "en": "Forged; Version 2.1 - Version 3.0 Event: Stellar Reunion",
-  "es": "Liyue"
+  "es": "Forja; Version 2.1 - Version 3.0 Event: Stellar Reunion"
  },
  "the-catch": {
   "ru": "Ассоциация рыболовов Инадзумы",
   "en": "Exchange at the Inazuma Fishing Association",
-  "es": "Inazuma"
+  "es": "Intercambio en la Asociación de Pesca (Inazuma)"
+ },
+ "blazing-lionfang": {
+  "ru": "Событие версии 7.3",
+  "en": "Version 7.3 Event",
+  "es": "Evento de la versión 7.3"
  }
 }

@@ -1,6 +1,7 @@
 // История баннеров из открытых данных paimon.moe (MIT): github.com/MadeBaruna/paimon-moe
 // Запуск: npm run import (вызывается вместе с import-data)
 import { readFileSync, writeFileSync } from 'node:fs';
+import { fixBannerFour, fixBannerWeapons } from './lib/data-fixes.mjs';
 
 const SRC = 'https://raw.githubusercontent.com/MadeBaruna/paimon-moe/main/src/data/banners.js';
 const OUT = new URL('../src/data/generated/banner-history.json', import.meta.url);
@@ -24,13 +25,18 @@ const phaseOf = (b) => {
 };
 
 for (const b of banners.characters) {
-  phaseOf(b).characters.push({ name: b.name, five: map(b.featured, chars), four: map(b.featuredRare, chars) });
+  const four = fixBannerFour(b.version, day(b.start), map(b.featuredRare, chars));
+  phaseOf(b).characters.push({ name: b.name, five: map(b.featured, chars), four });
 }
 for (const b of banners.weapons) {
-  phaseOf(b).weapons = { name: b.name, five: map(b.featured, weapons), four: map(b.featuredRare, weapons) };
+  const five = fixBannerWeapons(b.version, day(b.start), map(b.featured, weapons));
+  phaseOf(b).weapons = { name: b.name, five, four: map(b.featuredRare, weapons) };
 }
+// У Молитвы хроник в источнике бывает неверная версия — кладём в уже созданную фазу с тем же днём начала
 for (const b of banners.chronicled ?? []) {
-  phaseOf(b).chronicled = { name: b.name, five: map(b.featured, chars, weapons), four: map(b.featuredRare, chars, weapons) };
+  const startDay = day(b.start);
+  const phase = phases.get(`${b.version}|${startDay}`) ?? [...phases.values()].find((p) => day(p.start) === startDay) ?? phaseOf(b);
+  phase.chronicled = { name: b.name, five: map(b.featured, chars, weapons), four: map(b.featuredRare, chars, weapons) };
 }
 
 // Нумерация фаз внутри версии и отметка «впервые / повтор» для 5★ персонажей

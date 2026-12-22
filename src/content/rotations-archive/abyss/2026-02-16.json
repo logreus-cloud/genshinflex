@@ -91,10 +91,21 @@
           "name": "Зал 11-1",
           "halves": [
             {
-              "enemies": []
+              "enemies": [
+                {
+                  "id": "Large Pyro Slime"
+                },
+                {
+                  "id": "Pyro Slime"
+                }
+              ]
             },
             {
-              "enemies": []
+              "enemies": [
+                {
+                  "id": "Primordial Bathysmal Vishap Hatchling"
+                }
+              ]
             }
           ]
         },

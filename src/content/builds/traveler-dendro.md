@@ -26,7 +26,7 @@ mainStats:
   circlet: "Шанс / Крит. урон"
 substats: ["Восст. энергии", "Шанс / Крит. урон", "Сила атаки %"]
 teams:
-  - name: "Цветение (Нилу)"
+  - name: "Бутонизация (Нилу)"
     members: [nilou, xingqiu, traveler-dendro, sangonomiya-kokomi]
   - name: "Катализ (Аль-Хайтам)"
     members: [alhaitham, yae-miko, kuki-shinobu, traveler-dendro]

@@ -10,5 +10,3 @@
 **Partners:** with Electro — Sandrone or Wriothesley, Yae Miko and Alyosha or Nicole; with Anemo — Vesna, Vodyanitsa and Faruzan, or Mizuki with the Cryo Traveler. Pairs well with anything that gives the team ATK: Nicole, the Tenacity of the Millelith set.
 
 **Constellations:** C2 is a good stopping point for most teams: it gives ATK and shreds enemy resistance. C1 and C6 raise her personal damage.
-
-**In endgame right now:** in almost every recommended team for the first half of Abyss Floor 12; in the Theater she's a Special Guest.

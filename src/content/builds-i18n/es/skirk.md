@@ -14,5 +14,3 @@
 **Constelaciones:** Skirk está completa en C0. La primera mejora más notable es C1: cada fisura absorbida invoca una hoja de cristal que inflige un 500 % de su ATQ. C2 da +10 de astucia y +70 % de ATQ tras Caos: Exterminio. C6 añade ataques coordinados y reducción del daño recibido.
 
 **Puntos débiles:** solo funciona en Congelación con Hydro y Cryo, y sus mejores equipos dependen de las caras Escoffier y Furina, ambas 5★. A los jugadores nuevos les costará acostumbrarse al modo y a absorber las fisuras a tiempo.
-
-**En los gachapones:** Skirk vuelve en la segunda fase de 7.1, desde el 13 de octubre, junto a Escoffier y su espada Fulgor Cerúleo.

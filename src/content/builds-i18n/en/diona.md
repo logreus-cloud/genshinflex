@@ -12,5 +12,3 @@
 **Constellations:** C1 restores 15 energy after her Burst — a good stopping point for light investment. C2 shares the shield with nearby allies. C6 gives characters in the mist +200 Elemental Mastery above 50% HP and +30% incoming healing below 50% HP — a strong buff for reaction teams.
 
 **Weaknesses:** her Burst field doesn't move, which is awkward against mobile and large enemies. Her own damage is low, so she can't replace an off-field damage dealer.
-
-**On the banners:** Diona is one of the 4★ characters in the first phase of 7.1 (until October 13) — a convenient time to pick up her constellations.

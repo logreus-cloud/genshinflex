@@ -14,5 +14,3 @@
 **Constelaciones:** primero el arma exclusiva o C1. C1 es una de las constelaciones más fuertes para Congelación: con cuatro personajes Hydro y Cryo, todo el equipo gana +60 % de Daño CRIT Cryo. C2 añade daño a los ataques Cryo de los aliados y C6, parfaits extra con los ataques del personaje activo.
 
 **Puntos débiles:** fuera de equipos Hydro/Cryo su reducción de RES casi desaparece, y Escoffier se queda en una sanadora corriente con daño fuera del campo.
-
-**En los gachapones:** Escoffier vuelve en la segunda fase de 7.1, desde el 13 de octubre, junto a Skirk y su lanza Sinfonista de Aromas.

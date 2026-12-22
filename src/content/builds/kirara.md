@@ -26,9 +26,9 @@ substats: ["Восст. энергии", "HP %", "HP"]
 teams:
   - name: "Обострение (Кэ Цин)"
     members: [keqing, fischl, kirara, kaedehara-kazuha]
-  - name: "Цветение (Нилу)"
+  - name: "Бутонизация (Нилу)"
     members: [nilou, nahida, kirara, barbara]
-  - name: "Цветение (Нилу)"
+  - name: "Бутонизация (Нилу)"
     members: [nilou, alhaitham, kirara, xingqiu]
 sources:
   - title: genshin.gg

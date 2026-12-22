@@ -26,7 +26,7 @@ teams:
     members: [clorinde, fischl, nahida, kaedehara-kazuha]
   - name: "Обострение (Клоринда)"
     members: [clorinde, yae-miko, nahida, zhongli]
-  - name: "Квикбум (Клоринда)"
+  - name: "Квикблум (Клоринда)"
     members: [clorinde, fischl, nahida, furina]
 sources:
   - title: genshin.gg

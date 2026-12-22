@@ -10,5 +10,3 @@
 **Compañeros:** con Electro — Sandrone o Wriothesley, Yae Miko y Alyosha o Nicole; con Anemo — Vesna, Vodyanitsa y Faruzan, o Mizuki con el Viajero Cryo. Combina bien con quien dé ATQ al equipo: Nicole, el set Tenacidad de la Geoarmada.
 
 **Constelaciones:** C2 es un buen punto para detenerse en la mayoría de equipos: da ATQ y reduce la resistencia enemiga. C1 y C6 aumentan su daño personal.
-
-**En el endgame ahora:** está en casi todos los equipos recomendados para la primera mitad del piso 12 del Abismo; en el Teatro es Invitada Especial.

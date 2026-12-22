@@ -23,7 +23,7 @@ mainStats:
   circlet: "Шанс / Крит. урон"
 substats: ["Восст. энергии", "Шанс / Крит. урон", "Сила атаки %"]
 teams:
-  - name: "Лунный заряд (Бездна 7.0)"
+  - name: "Лунный заряд"
     members: [flins, columbina, ineffa, ororon]
   - name: "Тазер Инеффы"
     members: [ifa, ineffa, ororon, furina]

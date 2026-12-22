@@ -12,5 +12,3 @@
 **Constelaciones:** primero el arma exclusiva, después las constelaciones. La más fuerte es C2: da de inmediato el máximo de acumulaciones y +40% de ATQ. C1 añade un uso más de la espada por postura y daño de reacción; C6 añade una forma nueva y más fuerte de la espada.
 
 **Puntos débiles:** fuera del Torbellino Estelar Vesna apenas funciona, y su daño depende mucho de los apoyos: sin Odette y un aliado Cryo baja notablemente.
-
-**En el endgame ahora:** la primera mitad del piso 12 del Abismo potencia Torbellino y Torbellino Estelar: es su contenido.
