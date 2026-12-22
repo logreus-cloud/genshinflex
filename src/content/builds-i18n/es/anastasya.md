@@ -9,9 +9,9 @@
 
 **Estadísticas:** ATQ y crítico. Reloj y cáliz de ATQ, tiara de crítico. Con el nuevo conjunto de la 7.3 sobra Prob. CRIT, así que elige una tiara de Daño CRIT.
 
-**Arco exclusivo** «Silverdawn» (5★, Daño CRIT): la mejor opción. Tras su habilidad o definitiva: +40% de ATQ y +40% de Daño CRIT de las reacciones de Destello Estelar durante 6 s; cada reacción de este tipo lo prolonga 3 s (hasta 8 veces) y le devuelve 10 de energía una vez cada 18 s. Aún no está en la base de armas de la web, por eso la lista muestra alternativas.
+**Arco exclusivo** «Alba Argéntea» (5★, Daño CRIT): la mejor opción. Tras su habilidad o definitiva: +40% de ATQ y +40% de Daño CRIT de las reacciones de Destello Estelar durante 6 s; cada reacción de este tipo lo prolonga 3 s (hasta 8 veces) y le devuelve 10 de energía una vez cada 18 s.
 
-**Mejor conjunto** — «Advenimiento de una Época», del nuevo dominio de la 7.3. 2 piezas: +18% de ATQ. 4 piezas: +20% de Prob. CRIT del daño Cryo y otro +20% si es daño de Destello Estelar. Las cargas se obtienen con la habilidad, la definitiva y los ataques normales, y en el campo pierde 1 cada 3 s, así que jugando activamente el efecto se mantiene. Aún no está en la base de artefactos de la web.
+**Mejor conjunto** — «Advenimiento de una Época», del nuevo dominio de la 7.3. 2 piezas: +18% de ATQ. 4 piezas: +20% de Prob. CRIT del daño Cryo y otro +20% si es daño de Destello Estelar. Las cargas se obtienen con la habilidad, la definitiva y los ataques normales, y en el campo pierde 1 cada 3 s, así que jugando activamente el efecto se mantiene.
 
 **Constelaciones:** C1 mejora mucho la condecoración, C2 da +50% de Daño CRIT a las reacciones del equipo (amor) o un 130% del daño de la lanza (gloria), C6 añade un golpe de Triunfo o Condena sin esperar al sello.
 

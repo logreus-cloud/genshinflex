@@ -7,7 +7,7 @@
 
 **Estadísticas:** todo a ATQ: de él dependen el escudo, el bono de ATQ y el bono a la reacción. A nivel 10 su definitiva da al equipo el 10% de su ATQ (400 como máximo): con 2500 de ATQ son +250. La Recarga de Energía importa hasta C1, porque su definitiva cuesta 60.
 
-**Arma exclusiva** — el mandoble «Torrents of Spring» (5★, ATQ como estadística secundaria), su mejor opción. Da +16% de ATQ, y los golpes Electro de Dánica aumentan un 20% el daño de Superconductor Estelar del personaje activo durante 15 s. Cuando ella misma golpea con la reacción, el efecto se refuerza: otro +16% de ATQ para ella y +20% de daño de reacción para el personaje activo. Funciona también fuera del campo. Aún no está en la base de armas de la web.
+**Arma exclusiva** — el mandoble «Marea de la Primavera» (5★, ATQ como estadística secundaria), su mejor opción. Da +16% de ATQ, y los golpes Electro de Dánica aumentan un 20% el daño de Superconductor Estelar del personaje activo durante 15 s. Cuando ella misma golpea con la reacción, el efecto se refuerza: otro +16% de ATQ para ella y +20% de daño de reacción para el personaje activo. Funciona también fuera del campo.
 
 **Opción gratuita:** el mandoble 4★ «Colmillo Leoardiente» (Recarga de Energía), de un evento de la versión 7.3 que empieza el 31 de diciembre. Tras 5 s fuera del campo da +20% de ATQ y un golpe del 280% de ATQ al entrar, una vez cada 14 s. Encaja con el estilo de «entrar, dar el escudo y salir».
 

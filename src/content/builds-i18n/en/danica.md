@@ -7,7 +7,7 @@
 
 **Stats:** everything into ATK — the shield, the ATK buff and the reaction bonus all depend on it. At level 10 her Burst gives the party 10% of her ATK (400 at most): that's +250 at 2500 ATK. Energy Recharge matters until C1, since her Burst costs 60.
 
-**Signature weapon** — the claymore Torrents of Spring (5★, ATK substat), her best option. It gives +16% ATK, and Danica's Electro hits raise the active character's Stellar-Conduct DMG by 20% for 15s. When she deals damage with the reaction herself, the effect strengthens: another +16% ATK for her and +20% reaction DMG for the active character. It works off-field too. The site's weapon database doesn't have it yet.
+**Signature weapon** — the claymore Torrents of Spring (5★, ATK substat), her best option. It gives +16% ATK, and Danica's Electro hits raise the active character's Stellar-Conduct DMG by 20% for 15s. When she deals damage with the reaction herself, the effect strengthens: another +16% ATK for her and +20% reaction DMG for the active character. It works off-field too.
 
 **Free option:** the 4★ claymore Blazing Lionfang (Energy Recharge) from a version 7.3 event that starts on December 31. After 5s off-field it gives +20% ATK and a 280% ATK strike when she comes on field, once every 14s. It fits the "come in, shield, swap out" playstyle.
 

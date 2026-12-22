@@ -9,9 +9,9 @@
 
 **Stats:** ATK and crit. ATK sands and goblet, crit circlet. With the new 7.3 set you get enough CRIT Rate, so go for a CRIT DMG circlet.
 
-**Signature bow** Silverdawn (5★, CRIT DMG) is the best option. After her Skill or Burst: +40% ATK and +40% CRIT DMG for Stellar Glimmer reactions for 6s; each such reaction extends it by 3s (up to 8 times) and restores 10 Energy to her once every 18s. The site's weapon database doesn't have it yet, so the list shows replacements.
+**Signature bow** Silverdawn (5★, CRIT DMG) is the best option. After her Skill or Burst: +40% ATK and +40% CRIT DMG for Stellar Glimmer reactions for 6s; each such reaction extends it by 3s (up to 8 times) and restores 10 Energy to her once every 18s.
 
-**Best set** — Epochal Advent from the new 7.3 domain. 2-piece: +18% ATK. 4-piece: +20% Cryo CRIT Rate, plus another +20% if it's Stellar Glimmer DMG. Stacks come from her Skill, Burst and Normal Attacks, and she loses 1 stack every 3s on field, so with active play the effect stays up. The site's artifact database doesn't have it yet.
+**Best set** — Epochal Advent from the new 7.3 domain. 2-piece: +18% ATK. 4-piece: +20% Cryo CRIT Rate, plus another +20% if it's Stellar Glimmer DMG. Stacks come from her Skill, Burst and Normal Attacks, and she loses 1 stack every 3s on field, so with active play the effect stays up.
 
 **Constellations:** C1 greatly improves Accolades, C2 gives +50% CRIT DMG to party reactions (Love) or 130% spear damage (Honor), C6 adds a Triumph or Doom strike without waiting for the Seal.
 

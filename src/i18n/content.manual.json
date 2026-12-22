@@ -4371,6 +4371,22 @@
   "en": "Furiosa, battle-hardened",
   "es": "Furiosa, curtida en batalla"
  },
+ "Сигнатурка: атака и крит. урон реакций Звёздного блеска, возвращает энергию": {
+  "en": "Signature: ATK and CRIT DMG for Stellar Glimmer reactions, restores Energy",
+  "es": "Arma exclusiva: ATQ y Daño CRIT de las reacciones de Destello Estelar, devuelve energía"
+ },
+ "4 предмета — лучший сет: шанс крита Крио урона и реакций Звёздного блеска": {
+  "en": "4-piece — the best set: CRIT Rate for Cryo DMG and Stellar Glimmer reactions",
+  "es": "4 piezas — el mejor conjunto: Prob. CRIT del daño Cryo y de las reacciones de Destello Estelar"
+ },
+ "Сигнатурка: атака себе и урон Звёздного проводника активному персонажу": {
+  "en": "Signature: ATK for her and Stellar-Conduct DMG for the active character",
+  "es": "Arma exclusiva: ATQ para ella y daño de Superconductor Estelar para el personaje activo"
+ },
+ "4★ за событие 7.3 (с 31 декабря): энергия и атака, удар при выходе на поле": {
+  "en": "4★ from a 7.3 event (from December 31): Energy and ATK, plus a strike when she comes on field",
+  "es": "4★ de un evento de la 7.3 (desde el 31 de diciembre): energía y ATQ, más un golpe al entrar en el campo"
+ },
  "Лучшая замена сигнатурке: много атаки себе и бонус атаки отряду": {
   "en": "Best replacement for her signature: lots of ATK for her and an ATK bonus for the party",
   "es": "La mejor alternativa a su arma exclusiva: mucho ATQ para ella y bono de ATQ al equipo"

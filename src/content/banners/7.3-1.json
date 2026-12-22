@@ -5,7 +5,7 @@
   "end": "2027-01-05T18:00",
   "featured": [{ "slug": "anastasya" }, { "slug": "danica" }],
   "fourStars": ["alyosha", "layla", "sucrose"],
-  "weapons": [],
+  "weapons": ["silverdawn", "torrents-of-spring"],
   "sources": [
     { "title": "HoYoLAB", "url": "https://www.hoyolab.com/article/47788145" },
     { "title": "Genshin Impact Wiki", "url": "https://genshin-impact.fandom.com/wiki/Version/7.3" },
