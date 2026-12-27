@@ -1,24 +1,17 @@
 // Данные для калькулятора прокачки: public/data/levelup.json
-//  - опыт по уровням персонажа и оружия — из игровых таблиц (AnimeGameData, ExcelBinOutput);
+//  - опыт по уровням персонажа и оружия — из src/data/level-exp.json (игровые таблицы до 90 уровня, они не меняются);
 //  - материалы возвышения персонажей, оружия и талантов — из genshin-db;
 //  - названия и иконки материалов на трёх языках.
 // Запуск: node scripts/import-levelup.mjs (входит в npm run import)
 import genshin from 'genshin-db';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
-const EXCEL = 'https://gitlab.com/Dimbreath/AnimeGameData/-/raw/master/ExcelBinOutput';
 const LOCALES = { ru: 'Russian', en: 'English', es: 'Spanish' };
 // На enka.network есть не все иконки материалов — берём с gi.yatta.moe
 const CDN = 'https://gi.yatta.moe/assets/UI/';
 
-const excel = (name) => fetch(`${EXCEL}/${name}.json`, { signal: AbortSignal.timeout(60_000) }).then((r) => r.json());
-const avatarLevels = await excel('AvatarLevelExcelConfigData');
-const weaponLevels = await excel('WeaponLevelExcelConfigData');
 // exp[i] — сколько опыта нужно с уровня i+1 до i+2
-const exp = {
-  avatar: avatarLevels.sort((a, b) => a.level - b.level).filter((x) => x.level < 90).map((x) => x.exp),
-  weapon: weaponLevels.sort((a, b) => a.level - b.level).filter((x) => x.level < 90).map((x) => x.requiredExps),
-};
+const exp = JSON.parse(readFileSync('src/data/level-exp.json', 'utf8'));
 if (exp.avatar.reduce((s, x) => s + x, 0) !== 8362650) throw new Error('таблица опыта персонажей изменилась — проверьте данные');
 
 const materials = new Map();
