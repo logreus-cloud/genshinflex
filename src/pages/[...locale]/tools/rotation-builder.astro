@@ -180,8 +180,8 @@ const presets = [
     if (slot && t.dataset.f) {
       const m = state.m[Number(slot.dataset.i)];
       const f = t.dataset.f as keyof Member;
-      if (f === 'er' || f === 'k') (m[f] as number | undefined) = t.value ? Number(t.value) : undefined;
-      else (m[f] as string | undefined) = t.value || undefined;
+      if (f === 'er' || f === 'k') m[f] = t.value ? Number(t.value) : undefined;
+      else if (f === 'w' || f === 'a') m[f] = t.value || undefined;
       save();
     }
     if (t === presetSel && t.value) {
