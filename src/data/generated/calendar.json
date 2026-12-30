@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "items": [
     {
       "id": "ann-22090",
@@ -15,6 +15,18 @@
       "version": "7.3"
     },
     {
+      "id": "ann-22045",
+      "kind": "event",
+      "start": "2026-12-29T05:00",
+      "end": "2027-01-18T03:59",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/8ade88efb017b5cdf1ed4ec78af4aba7_2833246068451216667_transformed.jpg",
+      "title": {
+        "en": "The Wind's Refrain, the Flower's Name",
+        "ru": "Песнь ветра и имя цветка",
+        "es": "Evento «El canto del viento y el nombre de la flor»"
+      }
+    },
+    {
       "id": "ann-21168",
       "kind": "event",
       "start": "2026-12-21T05:00",
@@ -24,18 +36,6 @@
         "en": "Stygian Onslaught",
         "ru": "Мрачный натиск",
         "es": "Evento «Conflagración estigia»"
-      }
-    },
-    {
-      "id": "ann-22044",
-      "kind": "event",
-      "start": "2026-12-16T05:00",
-      "end": "2026-12-28T03:59",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0f02ca5312abd38f05d2d0142f6dcaad_8772580555059843944_transformed.jpg",
-      "title": {
-        "en": "A Study in Divergence",
-        "ru": "Исследование расхождений",
-        "es": "Evento «Estudio de divergencias»"
       }
     },
     {
