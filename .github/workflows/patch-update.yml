@@ -143,3 +143,10 @@ jobs:
         if: steps.decide.outputs.deploy == 'true'
         run: |
           echo "Выкладка: [https://genshinflex.com](https://genshinflex.com)" >> "$GITHUB_STEP_SUMMARY"
+
+      # Сайт уже выложен на прежних данных, но запуск должен быть красным: иначе поломку источника никто не заметит
+      - name: Сообщить об упавшем импорте
+        if: ${{ !cancelled() && steps.import.outcome == 'failure' }}
+        run: |
+          echo "::error::Импорт данных упал, сайт работает на прежних данных. Подробности — в шаге «Импорт данных»"
+          exit 1
