@@ -4486,5 +4486,53 @@
  "2-я половина: все персонажи получают 75% бонус Пиро урона.": {
   "en": "Second Half: All characters gain a 75% Pyro DMG Bonus.",
   "es": "2.ª mitad: todos los personajes obtienen un 75 % de bono de Daño Pyro."
+ },
+ "Сезон 31 — стихии: Электро, Крио, Анемо": {
+  "en": "Season 31 — elements: Electro, Cryo, Anemo",
+  "es": "Temporada 31 — elementos: Electro, Cryo, Anemo"
+ },
+ "Особые гости — Николь, Дурин, Шилонен и Айно: их можно взять, если они есть у вас, хотя их стихии не входят в сезон": {
+  "en": "Special Guest Stars are Nicole, Durin, Xilonen and Aino: you can bring them if you own them, even though their elements are not part of the season",
+  "es": "Los invitados especiales son Nicole, Durin, Xilonen y Aino: puedes usarlos si los tienes, aunque sus elementos no formen parte de la temporada"
+ },
+ "Новые секреты актёрского мастерства у Волчонка: Иансан, Дурин, Лань Янь и Цзы Бай": {
+  "en": "New Thespian Tricks from Wolfy: Iansan, Durin, Lan Yan and Zibai",
+  "es": "Nuevas técnicas teatrales de Lobezno: Iansan, Durin, Lan Yan y Zibai"
+ },
+ "Враги актов пока не объявлены — дополним, когда появятся": {
+  "en": "Act enemies have not been announced yet — we will add them once they are known",
+  "es": "Los enemigos de los actos aún no se han anunciado: los añadiremos cuando se conozcan"
+ },
+ "Сандроне, Яэ Мико и Бэй Доу — стартовые; Бэй Доу желательна на C6": {
+  "en": "Sandrone, Yae Miko and Beidou are opening characters; Beidou is best at C6",
+  "es": "Sandrone, Yae Miko y Beidou son iniciales; Beidou rinde mejor con C6"
+ },
+ "Сандроне и Яэ Мико — стартовые, Николь — особый гость": {
+  "en": "Sandrone and Yae Miko are opening characters, Nicole is a special guest",
+  "es": "Sandrone y Yae Miko son iniciales; Nicole es invitada especial"
+ },
+ "Мидзуки — стартовая": {
+  "en": "Mizuki is an opening character",
+  "es": "Mizuki es inicial"
+ },
+ "Лунный заряд (Клоринда)": {
+  "en": "Lunar-Charged (Clorinde)",
+  "es": "Electrocargado Lunar (Clorinde)"
+ },
+ "Ягода — стартовая, Айно — особый гость и единственный Гидро-персонаж сезона": {
+  "en": "Jahoda is an opening character; Aino is a special guest and the season's only Hydro character",
+  "es": "Jahoda es inicial; Aino es invitada especial y el único personaje Hydro de la temporada"
+ },
+ "Дурин и Николь — особые гости": {
+  "en": "Durin and Nicole are special guests",
+  "es": "Durin y Nicole son invitados especiales"
+ },
+ "Стихии, стартовый состав и гости — из официального описания версии 7.3. Команды — из гайдов сайта: в них все персонажи допущены в этот сезон. Одетта нужна сразу в трёх отрядах, поэтому распределите её выходы заранее.": {
+  "en": "Elements, opening characters and guests come from the official Version 7.3 details. Teams come from our guides, and every character in them is allowed this season. Odette is needed in three teams, so plan her appearances in advance.",
+  "es": "Los elementos, los personajes iniciales y los invitados proceden de los detalles oficiales de la versión 7.3. Los equipos son de nuestras guías y todos sus personajes están permitidos esta temporada. Odette hace falta en tres equipos, así que planifica sus apariciones con antelación."
+ },
+ "HoYoverse: подробности обновления 7.3": {
+  "en": "HoYoverse: Version 7.3 Update Details",
+  "es": "HoYoverse: detalles de la versión 7.3"
  }
 }
