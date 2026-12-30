@@ -63,18 +63,6 @@
       }
     },
     {
-      "id": "ann-22041",
-      "kind": "event",
-      "start": "2026-12-16T00:00",
-      "end": "2026-12-30T23:59",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
-      "title": {
-        "en": "Adventurer's Booster Bundles",
-        "ru": "Наборы помощи приключенцам",
-        "es": "Paquetes de apoyo al aventurero"
-      }
-    },
-    {
       "id": "ann-22042",
       "kind": "event",
       "start": "2026-12-16T00:00",
