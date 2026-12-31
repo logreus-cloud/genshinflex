@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "id": "ann-22090",
@@ -13,6 +13,18 @@
         "es": "Detalles de la versión 7.3"
       },
       "version": "7.3"
+    },
+    {
+      "id": "ann-21368",
+      "kind": "event",
+      "start": "2026-12-31T05:00",
+      "end": "2027-01-18T03:59",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2025/10/10/a066dbf310d6c4a5e2c22b1f8324b732_1404755613436123246_transformed.jpg",
+      "title": {
+        "en": "Genius Invokation TCG - Heated Battle Mode",
+        "ru": "Священный призыв семерых: Горячая битва",
+        "es": "Invocación de los Sabios - Modo contienda"
+      }
     },
     {
       "id": "ann-22045",
